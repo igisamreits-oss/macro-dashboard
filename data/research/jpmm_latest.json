@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T22:34:09.526883+00:00",
+  "fetched_at": "2026-11-30T10:34:10.148252+00:00",
   "items": [
     {
       "platform": "JPM",
@@ -36,8 +36,8 @@
         }
       ],
       "tags": [
-        "SMid Biotechnology",
-        "Biotechnology - Large Cap"
+        "Biotechnology - Large Cap",
+        "SMid Biotechnology"
       ],
       "publish_time": "2026-11-20"
     },
@@ -69,35 +69,6 @@
         "Economic and Policy Research"
       ],
       "publish_time": "2026-11-27"
-    },
-    {
-      "platform": "JPM",
-      "doc_id": "GPS-5533358-0",
-      "publication_id": "KAL-1-75WX91VF",
-      "title": "Transportation & Logistics",
-      "summary": "",
-      "link": "https://markets.jpmorgan.com/research/open?documentId=GPS-5533358-0",
-      "authors": [
-        {
-          "name": "Brian P. Ossenbeck, CFA",
-          "team": "Airfreight & Surface Transportation / Shipping",
-          "email": "brian.p.ossenbeck@jpmorgan.com"
-        },
-        {
-          "name": "Grady Carr",
-          "team": "Airfreight & Surface Transportation / Shipping",
-          "email": "grady.carr@jpmchase.com"
-        },
-        {
-          "name": "Brandon Wexler",
-          "team": "Airfreight & Surface Transportation / Shipping",
-          "email": "brandon.wexler@jpmchase.com"
-        }
-      ],
-      "tags": [
-        "Airfreight & Surface Transportation / Shipping"
-      ],
-      "publish_time": "2026-11-16"
     },
     {
       "platform": "JPM",
@@ -204,9 +175,9 @@
         }
       ],
       "tags": [
+        "China & HK Equity strategy",
         "Head of Asia and Co-Head of Global Emerging Markets Equity Strategy",
-        "Head of China Equity Research and Co-Head of Asia TMT Research",
-        "China & HK Equity strategy"
+        "Head of China Equity Research and Co-Head of Asia TMT Research"
       ],
       "publish_time": "2026-11-25"
     }
