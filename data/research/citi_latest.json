@@ -1,6 +1,85 @@
 {
-  "fetched_at": "2026-11-30T10:32:08.330008+00:00",
+  "fetched_at": "2026-11-30T22:33:05.006819+00:00",
   "items": [
+    {
+      "platform": "Citi",
+      "doc_id": "30482808",
+      "title": "We're Upgrading Sanofi to Buy",
+      "summary": "We're upgrading Sanofi to Buy and raising our target price to €120. After several pipeline disappointments saw the stock derate, we think Sanofi is getting back on track under its new CEO: It's rationalized the pipeline, expanded the Regeneron alliance and agreed to acquire Insmed.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyODA4",
+      "tags": [
+        "Rating Change",
+        "Target Price Change",
+        "Pharmaceuticals"
+      ],
+      "publish_time": "2026-11-30 00:00",
+      "thumbnail": "https://ir.citi.com/_iDAQuQ-csQaEhO9mjFuLKQwhqlP8IX4Pcn3DQVNkcNgQ815GdVYpGwdFa_-tW5J3C4IZ5xCKWmYV1s0jRA6jw%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30483136",
+      "title": "Will India's Resilient Growth Mean a 50-bp December Hike?",
+      "summary": "India's real GDP growth accelerated to 7.9% year over year. We raise our FY27 real GDP growth forecast to 7.7% year over year. As discussed herein, the upside revision and the risk of inflation staying above 6% might push policymakers to “front-load” and hike 50 basis points in December.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgzMTM2",
+      "tags": [
+        "India Economics",
+        "Economic Analysis",
+        "Economic Growth",
+        "Central Banks",
+        "Monetary Policy",
+        "Economic Forecast",
+        "Inflation"
+      ],
+      "publish_time": "2026-11-30 10:25",
+      "thumbnail": "https://ir.citi.com/50SbUq7C-ItsngH36dgfMNM8yLxoZE2ka0i_IvJhK_3gt3kKdeqURIT9aNjzxCcZOsb_xZgM1g1UdxtggoJKxw%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30482815",
+      "title": "U.S. Machinery: Thoughts on Data-Center Delays",
+      "summary": "Constraints on data-center construction predate the midterms and have been driven not only by regulations but also by bottlenecks in power, equipment, labor, and financing. We continue to think data-center delays are only likely to elongate the construction upcycle.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyODE1",
+      "tags": [
+        "Artificial Intelligence (AI)",
+        "Regulation",
+        "Elections",
+        "Machinery"
+      ],
+      "publish_time": "2026-11-30 04:00",
+      "thumbnail": "https://ir.citi.com/NNfVgPEfU4IgI26eEXQGRSYrYjCj62QxbQmZ6nwmoZVy0kKHzugejOTb_S1LTkS5LbhdltKXr7lFJMAy3FdjkQ%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30482968",
+      "title": "Soft China PMIs Raise Stakes for Policy Pivot",
+      "summary": "China's November data suggest the cyclical stabilization seen since late summer is stalling, as manufacturing PMI remained in contraction and production saw weak demand. Hints about a hoped-for policy pivot could come at the year-end Politburo meeting and Central Economic Work Conference.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyOTY4",
+      "tags": [
+        "Economic Analysis",
+        "Economic Growth",
+        "Fiscal Policy",
+        "China Economics"
+      ],
+      "publish_time": "2026-11-29 23:25",
+      "thumbnail": "https://ir.citi.com/K2gIeiier3cwMaerSABf_0ZhP83RFgnh0Xs17UNA4Cwj_tapEHa2mcePvQIHec8Afyt6Cv8wir5lYTpNB__mKA%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30482887",
+      "title": "ASEAN Equity Strategy: From Oil Shock to Rate Shock",
+      "summary": "Since June, the shock has moved from oil to rates. Malaysia moves to first in our preferences, for reasons we explore herein. The rest of our top five: Indonesia, Thailand, Singapore and the Philippines. We look at factors informing our analysis, from AI chips to El Niño and rice prices.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyODg3",
+      "tags": [
+        "Macro Strategy",
+        "Geopolitics",
+        "Model Portfolio",
+        "Emerging Markets Consumption",
+        "Diversified Banks",
+        "Auto Manufacturers"
+      ],
+      "publish_time": "2026-11-30 07:56",
+      "thumbnail": "https://ir.citi.com/PRjkVgTyHK1WfXBV2Y86t9_okASo8Lahjy2D2Kk0eVn2oB5higiQdgWxi8bHKEwT-yfvqrbvScw5j_spKVQ3LA%3D%3D"
+    },
     {
       "platform": "Citi",
       "doc_id": "30482813",
@@ -336,137 +415,6 @@
       ],
       "publish_time": "2026-11-24 04:49",
       "thumbnail": "https://ir.citi.com/6mm3QU-GybQfLixSNzrHy87rrY13NaCcAuVCXQBbqU-UE6o1XE29ka5O4C1hMXBIqlUicGWFz9bS1YurmdpGaQ%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30481803",
-      "title": "Quantitative Global Macro Strategy: The Quality Factor",
-      "summary": "We recap our case that the classic growth/inflation quadrant framework is incomplete, as levels alone fail to separate regimes cleanly in recessions and also in late-cycle periods, which we may be seeing now. We look at the closest historical analogues to today and offer further analysis.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgxODAz",
-      "tags": [
-        "Macro Strategy",
-        "Quantitative Global Macro Strategy",
-        "Cross Asset Strategy",
-        "Asset Allocation"
-      ],
-      "publish_time": "2026-11-23 15:40",
-      "thumbnail": "https://ir.citi.com/0-ckG1tDW2-viDzXxJNOUd0D7fX37Q21eRIBYR1FalUlHCUcRNhpAGyv-Rl7nvB0oQgqbO76dbOWF-Pvm3xVFw%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30481755",
-      "title": "NVIDIA Reinstates Jensen Huang",
-      "summary": "Nvidia reinstated Jensen Huang as CEO, a move we see as removing a key overhang, though uncertainty remains about the investigation into Huang's relationship with an alleged Chinese intelligence contact and Megaspeed-related export probes. We raise our target price to $240.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgxNzU1",
-      "tags": [
-        "Target Price Change",
-        "Artificial Intelligence (AI)",
-        "Semiconductors"
-      ],
-      "publish_time": "2026-11-23 10:43",
-      "thumbnail": "https://ir.citi.com/VX_dlU7KZJIIoGK05oDTB6brHKWiACRQHAVemfkc9pD5r4iUTOn3LksII7XtpGL-nspjM6eonvg1YFEqNcGQhw%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30481815",
-      "title": "Global FX Strategy: Flows Driving EURUSD Over Fundamentals",
-      "summary": "On Oct. 1 we flagged that EURUSD could reach 1.0850 on misvaluation alone, assuming unchanged relative real yields. Since then, relative real yields are at similar levels and EURUSD is actually now much closer to the 1.0850 area. Historically, such misvaluations tend to be short-lived.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgxODE1",
-      "tags": [
-        "Macro Strategy",
-        "Flows"
-      ],
-      "publish_time": "2026-11-23 15:39",
-      "thumbnail": "https://ir.citi.com/bmusHIeFZACLC7aij7NYK3x2pQkzsKRmtbwLUBnljStdOBFMDCRYWEZ1tqAaKtzZkY5D0wDvP-HZKWDBw3Un_w%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30481446",
-      "title": "Global Commodities: Broad-Based Selloff Is a Buying Opportunity",
-      "summary": "Commodity markets' major and broad-based selloff has accelerated, reflecting a broader weakening in risk assets with cyclical equities dropping sharply, alongside a sharp tech equity pullback and a hawkish Fed. That presents a buying opportunity in agricultural commodities, as we discuss.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgxNDQ2",
-      "tags": [
-        "Commodities Strategy",
-        "Macro Strategy",
-        "Market Forecasts"
-      ],
-      "publish_time": "2026-11-20 17:25",
-      "thumbnail": "https://ir.citi.com/_8Qpb5CLbAswH7Qv9-94H2N7vg18FGK2reBpB7cDZ7-RW80D5-7iq1MvN0FKdTq0svsX_FpGhAZpI7BdfaH21w%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30481357",
-      "title": "What Lies Ahead for Spain?",
-      "summary": "We look at the economic outlook for Spain should elections bring a conservative PP-Vox alliance government to power, as expected. We see GDP overperformance continuing given a housing upswing and a supply-friendly policy mix. We offer further analysis of potential impacts in this note.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgxMzU3",
-      "tags": [
-        "Fiscal Policy",
-        "Elections",
-        "Politics",
-        "Economic Growth"
-      ],
-      "publish_time": "2026-11-23 01:00",
-      "thumbnail": "https://ir.citi.com/CG05aWAcBOp4zL9tcHLwnrhuXdjUNmVnWv6JADznvOlbaTzjASYehSFt5D2KKJVKio8I0f_-x2NoxTOegquAdQ%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30481411",
-      "title": "We're Downgrading Vodafone to Sell",
-      "summary": "We're downgrading Vodafone to Sell. German operations remain under pressure and significant debt consolidation related to the terms of Vodafone's new OXG partnership looms in the medium term. Moreover, despite recent share-price underperformance, we see yet more downside risk.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgxNDEx",
-      "tags": [
-        "Telecommunications Operators",
-        "Short-Term View",
-        "Rating Change",
-        "Target Price Change",
-        "M&A/Divestiture",
-        "Internet of Things (IOT)"
-      ],
-      "publish_time": "2026-11-23 00:00",
-      "thumbnail": "https://ir.citi.com/Kq43IPDUQ6p6eQ1k-j3_yUDjrRfCOP-eCkMbEoq7Nf8aqi8Ip-SZadC3yemp01qYCw8sKbgzOiithkjVbiLDzQ%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30481360",
-      "title": "Five Big Debates About BT",
-      "summary": "BT remains a divisive stock. Fiber investment is maturing, while the TalkTalk acquisition is modestly accretive. But competition remains tough in UK fixed line, and free-cash-flow consensus forecasts continue to fall. In this note we address five main discussion topics about Sell-rated BT.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgxMzYw",
-      "tags": [
-        "Telecommunications Operators",
-        "Short-Term View",
-        "Target Price Change",
-        "Estimate Change",
-        "Earnings Preview"
-      ],
-      "publish_time": "2026-11-23 00:10",
-      "thumbnail": "https://ir.citi.com/c0JB9b5wT6TmjORUUrJsYHR0bKWQ3H1stAjkvYkC_X82023vvg350L-n-PDTC4UQFevsYlksROKKDgiAQ1F9rQ%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30481546",
-      "title": "Electrical Equipment Is Now Pricing In a Data-Center Plateau",
-      "summary": "The sell-off in electrical-equipment stocks reflects a confluence of concerns ranging from data-center permitting and financing to export curbs on GPUs. We think data centers plateauing from 2027 is now priced in. We see the sub-sector as oversold, but with few catalysts into year's end.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgxNTQ2",
-      "tags": [
-        "Artificial Intelligence (AI)",
-        "Electrical Equipment"
-      ],
-      "publish_time": "2026-11-22 21:52",
-      "thumbnail": "https://ir.citi.com/HzgIZsW3J6_wC0ApQLmuNQbRgKn4-oBy-hw95OyXzia5EvrPQTpo7CBOhxSrGODEF6cuslSOWJl8EieQLYGK1g%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30481548",
-      "title": "U.S. Application Software: Previewing Our 10th Annual Cloud Forum",
-      "summary": "Our 10th annual Cloud Forum will be held at AWS re:Invent on Nov. 30 in Las Vegas. We preview key themes in this note, including shifts in AI diffusion throughout software, harness and multi-model usage, cybersecurity, trends in enterprise tech spending, and more.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgxNTQ4",
-      "tags": [
-        "Application Software",
-        "Artificial Intelligence (AI)",
-        "Corporate Events/Special Situations"
-      ],
-      "publish_time": "2026-11-23 05:00",
-      "thumbnail": "https://ir.citi.com/8eBLdIQ3_woFFCSLVk5SbKfHvAOdLijW3Bqqei0d_xag55J0945LONcQVGT63Xqfh9xOemLU4gzJXeYT_Yepsg%3D%3D"
     }
   ]
 }
