@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-11-29T22:34:30.482904+00:00",
-  "window_start": "2026-11-22",
-  "window_end": "2026-12-27",
+  "fetched_at": "2026-11-30T05:58:06.826008+00:00",
+  "window_start": "2026-11-23",
+  "window_end": "2026-12-28",
   "source": "schedule.yml",
   "events": [
     {
