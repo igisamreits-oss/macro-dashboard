@@ -1,6 +1,34 @@
 {
-  "fetched_at": "2026-11-30T22:34:04.310428+00:00",
+  "fetched_at": "2026-12-01T10:33:07.352296+00:00",
   "items": [
+    {
+      "platform": "GS",
+      "doc_id": "b9c63383-6c40-466d-8961-96d996bb26b7",
+      "title": "Vivmark Residential (VMRK): Backtesting merger claims and layering on radial supply; Neutral",
+      "summary": "We introduce a Neutral rating on Vivmark Residential (VMRK) with a 12-month price target of $70 (representing an 11% TR), based on a 15.7x Q5–Q8 target FFO multiple. The AvalonBay–Equity Residential merger creates the la...",
+      "link": "https://marquee.gs.com/content/research/en/reports/2026/12/01/b9c63383-6c40-466d-8961-96d996bb26b7.html",
+      "authors": [
+        {
+          "name": "Julien Blouin",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Ryan Treais",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Shikhar Gupta",
+          "department": "REITs",
+          "division": "Research"
+        }
+      ],
+      "tags": [
+        "REITs"
+      ],
+      "publish_time": "2026-12-01"
+    },
     {
       "platform": "GS",
       "doc_id": "8ab62deb-00ee-4db9-a7df-cf7bfc71ad10",
@@ -1209,39 +1237,6 @@
         },
         {
           "name": "Shailee LNU",
-          "department": "REITs",
-          "division": "Research"
-        }
-      ],
-      "tags": [
-        "REITs"
-      ],
-      "publish_time": "2026-11-05"
-    },
-    {
-      "platform": "GS",
-      "doc_id": "71bd1ec8-87f1-4293-9132-14bee8f2af45",
-      "title": "Tanger Inc. (SKT): 3Q26 First Take: Slight FFO beat and guidance raise, as leasing momentum remains healthy",
-      "summary": "SKT reported 3Q26 FFO of $0.64/share, in line/+1.6% vs. GSe/FactSet consensus of $0.64/$0.63. SKT raised the midpoint of its 2026 FFO/share guidance ~1.0%, to $2.51, in line with the GSe and consensus estimate. SKT also ...",
-      "link": "https://marquee.gs.com/content/research/en/reports/2026/11/05/71bd1ec8-87f1-4293-9132-14bee8f2af45.html",
-      "authors": [
-        {
-          "name": "Caitlin Burrows",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Jeremy Kuhl",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Shailee LNU",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Harrison Slater",
           "department": "REITs",
           "division": "Research"
         }
