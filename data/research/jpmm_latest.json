@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T10:34:10.605014+00:00",
+  "fetched_at": "2026-12-02T22:34:25.130878+00:00",
   "items": [
     {
       "platform": "JPM",
@@ -36,34 +36,10 @@
         }
       ],
       "tags": [
-        "Biotechnology - Large Cap",
-        "SMid Biotechnology"
+        "SMid Biotechnology",
+        "Biotechnology - Large Cap"
       ],
       "publish_time": "2026-11-20"
-    },
-    {
-      "platform": "JPM",
-      "doc_id": "GPS-5507639-0",
-      "publication_id": "GPS-5563078-0",
-      "title": "Trillion Is the New Billion",
-      "summary": "",
-      "link": "https://markets.jpmorgan.com/research/open?documentId=GPS-5507639-0",
-      "authors": [
-        {
-          "name": "Erica R Spear",
-          "team": "North American Corporate Credit – Tech, Media, & Telecom (IG)",
-          "email": "erica.spear@jpmchase.com"
-        },
-        {
-          "name": "Quinn Degen",
-          "team": "North American Corporate Credit – Tech, Media, & Telecom (IG)",
-          "email": "quinn.degen@jpmchase.com"
-        }
-      ],
-      "tags": [
-        "North American Corporate Credit – Tech, Media, & Telecom (IG)"
-      ],
-      "publish_time": "2026-11-18"
     },
     {
       "platform": "JPM",
@@ -215,22 +191,51 @@
         }
       ],
       "tags": [
-        "North America Corporate Credit - Banks (IG), Nonbank Financials (IG), and Financials (HY)",
-        "Utilities and Midstream",
-        "IT Hardware/ Telecom & Networking Equipment",
-        "North American Corporate Credit – Tech, Media, & Telecom (IG)",
-        "North America Corporate Credit - Investment Grade Strategy",
-        "North America Corporate Credit - Electric Utilities",
-        "Co-Head of Global Fundamental Research",
-        "North America Corporate Credit - Technology and Telecommunication Services (HY)",
         "Head of North America Power, Utilities, Midstream, LNG, and Nuclear",
+        "IT Hardware/ Telecom & Networking Equipment",
+        "Electrical Equipment & Multi-Industry",
         "Securitized Products & Public Finance Commercial Mortgage-Backed Securities Strategy",
         "North America Corporate Credit - Distressed, High Yield and Leveraged Loans Strategy",
-        "Semiconductors & Semiconductor Capital Equipment / IT Hardware",
+        "North America Corporate Credit - Investment Grade Strategy",
+        "North America Corporate Credit - Banks (IG), Nonbank Financials (IG), and Financials (HY)",
+        "Co-Head of Global Fundamental Research",
         "North America Corporate Credit - Energy (HY)",
-        "Electrical Equipment & Multi-Industry"
+        "North America Corporate Credit - Electric Utilities",
+        "Utilities and Midstream",
+        "North America Corporate Credit - Technology and Telecommunication Services (HY)",
+        "Semiconductors & Semiconductor Capital Equipment / IT Hardware",
+        "North American Corporate Credit – Tech, Media, & Telecom (IG)"
       ],
       "publish_time": "2026-11-23"
+    },
+    {
+      "platform": "JPM",
+      "doc_id": "GPS-5533424-0",
+      "publication_id": "KAL-1-WTTNYFXL",
+      "title": "SMid Cap Industrials",
+      "summary": "",
+      "link": "https://markets.jpmorgan.com/research/open?documentId=GPS-5533424-0",
+      "authors": [
+        {
+          "name": "Tomohiko Sano",
+          "team": "North America Small and Mid Cap Industrials",
+          "email": "tomohiko.sano@jpmorgan.com"
+        },
+        {
+          "name": "Brendan Shea, CFA",
+          "team": "North America Small and Mid Cap Industrials",
+          "email": "brendan.shea@jpmorgan.com"
+        },
+        {
+          "name": "Ethan Coyle",
+          "team": "North America Small and Mid Cap Industrials",
+          "email": "ethan.coyle@jpmchase.com"
+        }
+      ],
+      "tags": [
+        "North America Small and Mid Cap Industrials"
+      ],
+      "publish_time": "2026-12-02"
     },
     {
       "platform": "JPM",
@@ -349,8 +354,8 @@
         }
       ],
       "tags": [
-        "China Consumer Research",
         "Banks and Healthcare",
+        "China Consumer Research",
         "Co-Head of Asia Pacific Consumer Research and Head of Asia Gaming/Leisure Research"
       ],
       "publish_time": "2026-11-19"
@@ -390,9 +395,9 @@
         }
       ],
       "tags": [
-        "Head of China Equity Research and Co-Head of Asia TMT Research",
         "Head of Asia and Co-Head of Global Emerging Markets Equity Strategy",
-        "China & HK Equity strategy"
+        "China & HK Equity strategy",
+        "Head of China Equity Research and Co-Head of Asia TMT Research"
       ],
       "publish_time": "2026-11-25"
     },
@@ -476,18 +481,18 @@
         }
       ],
       "tags": [
-        "LatAm Utilities",
-        "SC/AN Equity Strategy",
-        "APAC Equity Thematic and Sustainable Investing Research",
-        "Global Quantitative Strategy",
-        "Europe Corporate Credit - Healthcare, Transportation and Sustainable Investing",
+        "Global Index Research",
         "Sustainable Investing Research",
+        "Clean Energy, Power Infrastructure, and Sustainable Investing",
+        "Latin America and Brazil Equity Strategy",
+        "APAC Equity Thematic and Sustainable Investing Research",
+        "Europe Corporate Credit - Healthcare, Transportation and Sustainable Investing",
         "North America Corporate Credit - REITs, Transportation and Sustainable Investing",
         "EMEA Sustainable Investing Research",
-        "Clean Energy, Power Infrastructure, and Sustainable Investing",
-        "Global Index Research",
-        "European Equity Quantitative Strategy",
-        "Latin America and Brazil Equity Strategy"
+        "LatAm Utilities",
+        "Global Quantitative Strategy",
+        "SC/AN Equity Strategy",
+        "European Equity Quantitative Strategy"
       ],
       "publish_time": "2026-11-30"
     },
@@ -556,11 +561,11 @@
         }
       ],
       "tags": [
-        "IT Hardware/ Telecom & Networking Equipment",
         "Technology - Hardware",
-        "Technology and Telecoms",
+        "IT Hardware/ Telecom & Networking Equipment",
+        "Electrical Equipment & Multi-Industry",
         "Technology",
-        "Electrical Equipment & Multi-Industry"
+        "Technology and Telecoms"
       ],
       "publish_time": "2026-11-26"
     }

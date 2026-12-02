@@ -1,6 +1,141 @@
 {
-  "fetched_at": "2026-12-02T10:32:11.695767+00:00",
+  "fetched_at": "2026-12-02T22:32:24.805568+00:00",
   "items": [
+    {
+      "platform": "Citi",
+      "doc_id": "30483439",
+      "title": "The Daily Update: Two More Hikes, Then Cuts",
+      "summary": "Given a run of stronger data and equity markets' stabilization, we think a 25-basis-point Fed hike is likely next week, with another 25-bp hike on tap for January. But after that, we see the economy slowing and inflation cooling, leading to 25-bp cuts in June, September and November.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgzNDM5",
+      "tags": [
+        "U.S. Economics",
+        "Economic Analysis",
+        "Economic Forecast",
+        "Central Banks",
+        "Monetary Policy",
+        "Inflation"
+      ],
+      "publish_time": "2026-12-02 07:00",
+      "thumbnail": "https://ir.citi.com/77v-82IDtjeupccBljsp_7vL3tMSoqRCqNk7fbjHumSHNJOxNPF8XW-VtrBm2R3vXrn1KTELsxOPYtfR5_i3XQ%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30483698",
+      "title": "UK Economics:  We're Revising Our Bank-Rate Forecast",
+      "summary": "We're revising our bank-rate forecast. We now expect an earlier hike in December, with an additional hike in 2027's second quarter, followed by 2028 rate cuts. That assumes the Middle East conflict continues; should a credible truce emerge, the second hike would come later or not at all.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgzNjk4",
+      "tags": [
+        "UK Economics",
+        "Economic Forecast",
+        "Central Banks",
+        "Monetary Policy",
+        "Geopolitics"
+      ],
+      "publish_time": "2026-12-02 11:50",
+      "thumbnail": "https://ir.citi.com/_hF2PVnOTOoGVf6Ip6n1-qkbJ1hRjryG-oB1hrD9dma1eUzOYot5jpTwxTZoeJkPjSfqH3TzLbnbc4Afx17MRg%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30483292",
+      "title": "We're Upgrading Siemens Energy to Buy",
+      "summary": "We're upgrading Siemens Energy to Buy while lowering our target price to €162. We think the risk/reward has now turned positive on a six- to 12-month view. In this Deep Dive, we explore the long-term earnings power of the business given the depressed 2030 valuation, and offer more analysis.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgzMjky",
+      "tags": [
+        "Rating Change",
+        "Target Price Change",
+        "Estimate Change",
+        "Electrical Equipment",
+        "Deep Dive"
+      ],
+      "publish_time": "2026-12-01 23:55",
+      "thumbnail": "https://ir.citi.com/t1jPaWk5PLyXdrJnCagh0NToRT8UIIhscMHumV7gj4RIUNDniO7FM9MC8VcHNls6bAcylQnPfxo7JONdVs32Dw%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30483304",
+      "title": "We're Upgrading ABB to Buy",
+      "summary": "We're upgrading ABB to Buy. We think ABB shares can be seen as an electrification/data-center play, but also as a quality cyclical. Balance-sheet utilization questions are now largely answered following acquisitions, and return on capital employed looks set to remain above 20%.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgzMzA0",
+      "tags": [
+        "Electrical Equipment",
+        "Rating Change",
+        "Estimate Change"
+      ],
+      "publish_time": "2026-12-01 23:45",
+      "thumbnail": "https://ir.citi.com/WxeBA3Yjbc3olmCcDVv2rk4Io1INcxjWRWW2-Sqo04i0I72uMIkSoM526VgKBjkRYsLM8TjXuHYgi52HQ5zNjw%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30483315",
+      "title": "Western Europe Electrical Equipment and Machinery: 2027 Outlook",
+      "summary": "We see a three-pronged approach to 2027, and offer analysis of the data-center, non-data-center \"quality\" and deep-value segments in this note.  In parallel notes, we've upgraded ABB and Siemens Energy, downgraded Spirax, and are replacing Siemens with Legrand on our European Focus List.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgzMzE1",
+      "tags": [
+        "Electrical Equipment",
+        "Machinery",
+        "Deep Dive"
+      ],
+      "publish_time": "2026-12-02 00:20",
+      "thumbnail": "https://ir.citi.com/bRrIuuVUD_EMdr0ul7cop8e27JbanoFuOwO85G143lDFLqlLNyncw1UFf_euCxmwkpkTPoV75qXE5QulwCIuxA%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30483540",
+      "title": "Assessing the Impacts of the New U.S. Jobs Act",
+      "summary": "The Bipartisan American Affordability and Jobs Act of 2026 is now with President Trump for his signature. The legislation should accelerate transmission investment and improve project deliverability for renewables while addressing data-center affordability concerns.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgzNTQw",
+      "tags": [
+        "Regulation",
+        "Energy Transition",
+        "Diversified Utilities",
+        "Public Policy"
+      ],
+      "publish_time": "2026-12-02 02:12",
+      "thumbnail": "https://ir.citi.com/p_kWaEmcuYSAG-HwkHE7l4ObtSoHxVKl2g6WF09LcPa_LKc8DpE5texkv5RWfi721_9wbjvtd74Da4XqeNz1FA%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30483648",
+      "title": "2026 Global Healthcare Conference: Day 1 Highlights",
+      "summary": "On Day 1 of our Global Healthcare Conference in Miami, we hosted fireside chats with covered names including LGND, SMMT, RARE, ZBIO, OLMA, ARCT, LXRX and ZYME. We offer quick takes organized by the conference schedule and links to our related conference notes.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgzNjQ4",
+      "tags": [
+        "Corporate Events/Special Situations",
+        "Clinical Trials",
+        "Biotechnology"
+      ],
+      "publish_time": "2026-12-02 09:04",
+      "thumbnail": "https://ir.citi.com/DiPA7Hy4M69UmbCJ6A1sAwPTT8KsfKyRdnMeBjw4RuNdOR5sS3Jv6mxzijX7BaNIozb-jTc2rq6mq18mPd8J_A%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30483321",
+      "title": "German Auto Costs Prompt a Question: Cut Pay or Cut Plants?",
+      "summary": "German auto-factory costs are substantially higher than anywhere else in Europe, let alone China. That has auto makers including VW, Audi, Porsche and Mercedes pursuing measures to reduce German capacity, increasingly focused on bringing down their high German labor cost base.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgzMzIx",
+      "tags": [
+        "Labor Market",
+        "Auto Manufacturers",
+        "Consumer Spending",
+        "Electric Vehicles"
+      ],
+      "publish_time": "2026-12-02 00:00",
+      "thumbnail": "https://ir.citi.com/pwhIsLr_J5LriyUGDy57cyPRL30_zWx5lffd2ZFln5fPwGqSRdbzY66r37kJJmd_MJbSRSgbvQpYHCXQQkfopA%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30483360",
+      "title": "Brazil Economics: What to Expect From Lula 4.0, Pt. 4",
+      "summary": "We delve into fiscal-consolidation measures that Brazil has already approved and note further possible reforms, explaining why they're needed and offering our estimates for savings. This is the fourth and final report in our series explaining Brazil's major fiscal imbalances.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgzMzYw",
+      "tags": [
+        "Brazil Economics",
+        "Economic Analysis",
+        "Fiscal Policy"
+      ],
+      "publish_time": "2026-12-02 06:23",
+      "thumbnail": "https://ir.citi.com/A7YsEC_0fnQ1fr3Fhbq_wC0rTBU1gfb4QEeVtlZG_WN50wHW4n_00y2x4yunhdNt7750Ng7JJ48QgJkRVsGL1w%3D%3D"
+    },
     {
       "platform": "Citi",
       "doc_id": "30483227",
@@ -267,128 +402,6 @@
       ],
       "publish_time": "2026-11-26 08:00",
       "thumbnail": "https://ir.citi.com/YTdC256W8-VVSXmf6m4K3jM2xQCJ-TahQtCmUJ7Mt3ST1HjkgJJseIE8mxj_w1qGKgEIsQv3uIS683lrRBwMNg%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30482452",
-      "title": "Global Macro Strategy: Thankful for Duration",
-      "summary": "With alarm bells getting louder and continued equity softness, we believe rates should work at this point in the cycle, and the Fed should be the fastest-reacting central bank under sustained market pressure. We offer suggested tactics in this note.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyNDUy",
-      "tags": [
-        "Global Macro Strategy",
-        "Trade Idea",
-        "Cross Asset Strategy",
-        "Macro Strategy"
-      ],
-      "publish_time": "2026-11-25 15:42",
-      "thumbnail": "https://ir.citi.com/jJKsMtHwb6DDKq4vG0kycmDi6eOAIKu696JzkGtdEW6ZHxxgItLUJUxBc6pq5ROAiUre57RFzVJl-U1rwj8a_A%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30482137",
-      "title": "Our Survey Finds Holiday Spending Looks Strong",
-      "summary": "Our survey in partnership with Citi’s Innovation Lab found plans to spend ~12% more than in the 2025 holiday season. The K-shaped consumer theme showed up in the results, with higher-income households planning to spend significantly more year over year; inflation also remains a big theme.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyMTM3",
-      "tags": [
-        "Innovation Lab",
-        "Consumer Spending",
-        "Inflation",
-        "Retailing",
-        "Retailing -- Broadlines",
-        "Retailing -- Hardlines"
-      ],
-      "publish_time": "2026-11-25 03:00",
-      "thumbnail": "https://ir.citi.com/Ny3WiQNpGw4t1SmseV-BzNFA6bu_5bh1DZRLBCCGpFRTly3pJy2xxtkwQw7rbT1Pt1ntk19FMtRqVtUCUzTKqA%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30482292",
-      "title": "The Thesis for EU Autos Just Changed",
-      "summary": "A lack of positive reaction to announced EU auto quotas highlights investors' huge wall of worry, but we think the EU has changed the game, with the thesis for auto makers now significantly different. We see Renault as the obvious beneficiary and add a 90-day positive short-term view.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyMjky",
-      "tags": [
-        "Auto Makers",
-        "Short-Term View",
-        "Regulation"
-      ],
-      "publish_time": "2026-11-25 04:52",
-      "thumbnail": "https://ir.citi.com/Pv_-isIjqrYZ8vg3p3yYitcW_kYSa9Ddxcv-7Pm87KV3Cfb2zHNr-15sdUwdYO1IIivKAnF8d1rxEsFPcxZuyw%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30482361",
-      "title": "U.S. Economics: Strong But Stale Growth and Inflation",
-      "summary": "October's PCE report showed a familiar backdrop of strong growth and sticky inflation. We continue to caution that core PCE in both October and November will be a bit mechanically too strong due to issues stemming from 2025's government shutdown. We offer further analysis in this note.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyMzYx",
-      "tags": [
-        "U.S. Economics",
-        "Economic Analysis",
-        "Economic Forecast",
-        "Inflation",
-        "Economic Growth"
-      ],
-      "publish_time": "2026-11-25 10:00",
-      "thumbnail": "https://ir.citi.com/xKK9hiST0NIdbwUuYnFlElVbWC-WyRMRhRtebr793_IMHLbVjrUmTqouyMqZFj65ZWMhoQ0w32IGRdHRuZP6OQ%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30482118",
-      "title": "Medtronic Shrugs Off Headwinds",
-      "summary": "Medtronic delivered revenue of $9.36 billion, with results muddied by the MiniMed spin-out. We see Buy-rated MDT's business as remaining steadfast: Given guidance was reiterated and strong underlying demand across the portfolio, we remain confident as MDT prepares for upcoming headwinds.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyMTE4",
-      "tags": [
-        "Estimate Change",
-        "MedTech",
-        "Results Read-Across and Call Backs"
-      ],
-      "publish_time": "2026-11-24 15:28",
-      "thumbnail": "https://ir.citi.com/ys074lLMsIxGJK0H3NV6hn6NQDppynE68y40wYwL7zj_eWn5tw8KDQ2gDFJCK9a6QpnlNL7Wymegu8DHbB42bQ%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30482123",
-      "title": "We're Initiating Coverage of Agility Robotics at Buy/High Risk",
-      "summary": "We launch coverage of Agility Robotics at Buy/High Risk, with an $8 target price. We see AGLT as a unique public-market opportunity to invest in humanoid robots, which we think could represent the next major investment cycle given a potential ~$1 trillion total addressable market by 2032.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyMTIz",
-      "tags": [
-        "Initiation of Coverage",
-        "Electrical Equipment"
-      ],
-      "publish_time": "2026-11-25 04:00",
-      "thumbnail": "https://ir.citi.com/XJG0Pmc4RqH5d8u6hGzcZGqFE9v2xgdfLB2guyFlMYhDpPq8O9eMK1ebxIk0Wj9vYoow1qTKJJrxfrqsY-bkpA%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30482203",
-      "title": "Australia Economics: The Anatomy of Stagflation Risk",
-      "summary": "Australia's October CPI reading reinforced that policymakers remain far from declaring victory on inflation, with the details hawkish. We see little room for a dovish monetary-policy pivot despite labor-market loosening, expecting the cash rate to be on hold until 2027's third quarter.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyMjAz",
-      "tags": [
-        "Australia Economics",
-        "Economic Analysis",
-        "Economic Forecast",
-        "Inflation",
-        "Central Banks",
-        "Monetary Policy",
-        "Labor Market"
-      ],
-      "publish_time": "2026-11-24 21:49",
-      "thumbnail": "https://ir.citi.com/AJJ8CUDss7QVeezk3yMsNAqd0_yJzoHDoeaLXw3Xckl-EGTr4RuDZk67VD63xoDyUtCVsCf3VdtIOhBuCsWxHg%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30481851",
-      "title": "Powering America: How Will the Generation Stack Evolve?",
-      "summary": "Given changing assumptions about data-center growth, we take a closer look at how U.S. power supply and demand growth may evolve. We see U.S. power demand accelerating 4.9% through 2040, with meaningful gas additions complemented by nuclear, renewables and other resources.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgxODUx",
-      "tags": [
-        "Artificial Intelligence (AI)",
-        "Infrastructure Investment",
-        "Diversified Utilities",
-        "Natural Resources & ClimateTech"
-      ],
-      "publish_time": "2026-11-24 03:11",
-      "thumbnail": "https://ir.citi.com/UdP5rJjYfMiut1fxQoeBHeRG_H7JrvD_L8x4HARFbPDWaM17Nqs1Qjp44zhoMaApFifknie51NA28FOqcPNSxA%3D%3D"
     }
   ]
 }

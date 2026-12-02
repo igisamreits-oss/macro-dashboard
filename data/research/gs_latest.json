@@ -1,6 +1,130 @@
 {
-  "fetched_at": "2026-12-02T10:33:11.022159+00:00",
+  "fetched_at": "2026-12-02T22:33:24.599822+00:00",
   "items": [
+    {
+      "platform": "GS",
+      "doc_id": "d916b524-eb3e-40f4-913a-4598f41c9ac0",
+      "title": "Research Unplugged: What to Expect at the 2026 GS Financial Services Conference",
+      "summary": "In this podcast, we listen in as our entire Financial Services Research team – Richard Ramsden, Ryan Nash, Alex Blostein, James Yaro, Rob Cox and Caitlin Burrows– as they preview this year's Financial Services Conference...",
+      "link": "https://marquee.gs.com/content/research/en/reports/2026/12/02/d916b524-eb3e-40f4-913a-4598f41c9ac0.html",
+      "authors": [
+        {
+          "name": "Christopher Hussey",
+          "department": "Equity Research Management",
+          "division": "Research"
+        },
+        {
+          "name": "Sarah Herr",
+          "department": "Equity Research Management",
+          "division": "Research"
+        },
+        {
+          "name": "Richard Ramsden",
+          "department": "Banks",
+          "division": "Research"
+        },
+        {
+          "name": "Ryan Nash",
+          "department": "Regional Banks & Consumer Fin",
+          "division": "Research"
+        },
+        {
+          "name": "Alexander Blostein",
+          "department": "Asset Managers & Capital Mkts",
+          "division": "Research"
+        },
+        {
+          "name": "Robert Cox",
+          "department": "P&C, Life Insurance",
+          "division": "Research"
+        },
+        {
+          "name": "Caitlin Burrows",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "James Yaro",
+          "department": "Banks",
+          "division": "Research"
+        }
+      ],
+      "tags": [
+        "Regional Banks & Consumer Fin",
+        "P&C, Life Insurance",
+        "Banks",
+        "REITs",
+        "Asset Managers & Capital Mkts",
+        "Equity Research Management"
+      ],
+      "publish_time": "2026-12-02"
+    },
+    {
+      "platform": "GS",
+      "doc_id": null,
+      "title": "",
+      "summary": "",
+      "link": null,
+      "authors": [],
+      "tags": [],
+      "publish_time": null
+    },
+    {
+      "platform": "GS",
+      "doc_id": "77ed2be1-2169-4eb6-9b82-d2f555f0959e",
+      "title": "Alexandria Real Estate Equities Inc. (ARE): Takeaways from Investor Day - Long Road Ahead",
+      "summary": "On Wednesday, December 2nd, in NYC, ARE hosted their 2026 investor day. Key topics included the building blocks for the companies 2027 FFO guidance, occupancy trends into 2027, 2028 commentary, recent credit rating comme...",
+      "link": "https://marquee.gs.com/content/research/en/reports/2026/12/02/77ed2be1-2169-4eb6-9b82-d2f555f0959e.html",
+      "authors": [
+        {
+          "name": "Julien Blouin",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Ryan Treais",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Shikhar Gupta",
+          "department": "REITs",
+          "division": "Research"
+        }
+      ],
+      "tags": [
+        "REITs"
+      ],
+      "publish_time": "2026-12-02"
+    },
+    {
+      "platform": "GS",
+      "doc_id": "fe6a2dca-2942-4f5d-a4ab-a521b97d7233",
+      "title": "National Healthcare Properties Inc. (NHP): Updating Estimates and PT Following 3Q26",
+      "summary": "We are updating our NHP estimates following 3Q26 results. The shift to our estimates relates to the flow through of 3Q26 results, updated guidance, and the dilution from a more rapid pace of OMF sales than previously ant...",
+      "link": "https://marquee.gs.com/content/research/en/reports/2026/12/02/fe6a2dca-2942-4f5d-a4ab-a521b97d7233.html",
+      "authors": [
+        {
+          "name": "Julien Blouin",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Ryan Treais",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Shikhar Gupta",
+          "department": "REITs",
+          "division": "Research"
+        }
+      ],
+      "tags": [
+        "REITs"
+      ],
+      "publish_time": "2026-12-02"
+    },
     {
       "platform": "GS",
       "doc_id": "5704330e-a084-4c81-add4-bc2c6c4013b2",
@@ -1118,133 +1242,6 @@
         "REITs"
       ],
       "publish_time": "2026-11-09"
-    },
-    {
-      "platform": "GS",
-      "doc_id": "ef20415d-5c3d-4757-b637-97d62f32060a",
-      "title": "Safehold Inc. (SAFE): 3Q26 Update: Lower volumes amid market volatility offset by buybacks",
-      "summary": "Following 3Q26 earnings, we update our estimates for SAFE. We estimate Core EPS will decline by 5.0% in 2026, impacted by headwinds from SAFE's Park Hotel lease, followed by growth of +5.1% in 2027 given the impact of bu...",
-      "link": "https://marquee.gs.com/content/research/en/reports/2026/11/06/ef20415d-5c3d-4757-b637-97d62f32060a.html",
-      "authors": [
-        {
-          "name": "Caitlin Burrows",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Jeremy Kuhl",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Shailee LNU",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Harrison Slater",
-          "department": "REITs",
-          "division": "Research"
-        }
-      ],
-      "tags": [
-        "REITs"
-      ],
-      "publish_time": "2026-11-06"
-    },
-    {
-      "platform": "GS",
-      "doc_id": "6ef0cfdc-363f-4768-825e-512c3d22355d",
-      "title": "Simon Property Group (SPG): 3Q26 Recap: Beat and raise into 4Q with remerchandising in focus",
-      "summary": "SPG reported 3Q26 Nareit FFO of $3.09, including 1c of OPI contribution, while Real Estate FFO/share of $3.37 (+4.5% y/y) was +4.1%/+2.4% versus the GS/Visible Alpha Consensus estimates of $3.23/$3.29. The difference ver...",
-      "link": "https://marquee.gs.com/content/research/en/reports/2026/11/06/6ef0cfdc-363f-4768-825e-512c3d22355d.html",
-      "authors": [
-        {
-          "name": "Caitlin Burrows",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Jeremy Kuhl",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Harrison Slater",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Shailee LNU",
-          "department": "REITs",
-          "division": "Research"
-        }
-      ],
-      "tags": [
-        "REITs"
-      ],
-      "publish_time": "2026-11-06"
-    },
-    {
-      "platform": "GS",
-      "doc_id": "f5e60cd3-9c5a-4f21-aad4-a04edc50aa4d",
-      "title": "Tanger Inc. (SKT): 3Q26 Update: Solid operating trends, FFO growth, and AFFO growth continue",
-      "summary": "We update our model following 3Q26 earnings, raise our price target, and discuss key earnings call takeaways. We estimate SKT's core FFO growth at 8.7% in 2026 and 5.2% in 2027, with potential upside from earlier-than-modeled accretive acquisitions.",
-      "link": "https://marquee.gs.com/content/research/en/reports/2026/11/06/f5e60cd3-9c5a-4f21-aad4-a04edc50aa4d.html",
-      "authors": [
-        {
-          "name": "Caitlin Burrows",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Jeremy Kuhl",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Shailee LNU",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Harrison Slater",
-          "department": "REITs",
-          "division": "Research"
-        }
-      ],
-      "tags": [
-        "REITs"
-      ],
-      "publish_time": "2026-11-06"
-    },
-    {
-      "platform": "GS",
-      "doc_id": "b0ba4ed8-795c-4546-9176-9526dc2b0679",
-      "title": "Camden Property Trust (CPT): 3Q26 First Take: Expenses beat, but SS guide lowered",
-      "summary": "CPT reported 3Q26 Core FFO of $1.71 per share, 1.9% above GSe of $1.68 and 1.2% above Visible Alpha consensus of $1.69 (driven primarily by lower OpEx). Reported Core FFO was also $0.02 above the company’s $1.69 guidance midpoint.",
-      "link": "https://marquee.gs.com/content/research/en/reports/2026/11/05/b0ba4ed8-795c-4546-9176-9526dc2b0679.html",
-      "authors": [
-        {
-          "name": "Julien Blouin",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Ryan Treais",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Shikhar Gupta",
-          "department": "REITs",
-          "division": "Research"
-        }
-      ],
-      "tags": [
-        "REITs"
-      ],
-      "publish_time": "2026-11-05"
     }
   ]
 }
