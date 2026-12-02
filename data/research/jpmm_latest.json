@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T22:34:38.010175+00:00",
+  "fetched_at": "2026-12-02T10:34:10.605014+00:00",
   "items": [
     {
       "platform": "JPM",
@@ -215,20 +215,20 @@
         }
       ],
       "tags": [
-        "Utilities and Midstream",
         "North America Corporate Credit - Banks (IG), Nonbank Financials (IG), and Financials (HY)",
-        "Electrical Equipment & Multi-Industry",
-        "North America Corporate Credit - Energy (HY)",
+        "Utilities and Midstream",
+        "IT Hardware/ Telecom & Networking Equipment",
+        "North American Corporate Credit – Tech, Media, & Telecom (IG)",
+        "North America Corporate Credit - Investment Grade Strategy",
+        "North America Corporate Credit - Electric Utilities",
+        "Co-Head of Global Fundamental Research",
         "North America Corporate Credit - Technology and Telecommunication Services (HY)",
         "Head of North America Power, Utilities, Midstream, LNG, and Nuclear",
-        "IT Hardware/ Telecom & Networking Equipment",
         "Securitized Products & Public Finance Commercial Mortgage-Backed Securities Strategy",
-        "North America Corporate Credit - Investment Grade Strategy",
-        "Semiconductors & Semiconductor Capital Equipment / IT Hardware",
         "North America Corporate Credit - Distressed, High Yield and Leveraged Loans Strategy",
-        "North America Corporate Credit - Electric Utilities",
-        "North American Corporate Credit – Tech, Media, & Telecom (IG)",
-        "Co-Head of Global Fundamental Research"
+        "Semiconductors & Semiconductor Capital Equipment / IT Hardware",
+        "North America Corporate Credit - Energy (HY)",
+        "Electrical Equipment & Multi-Industry"
       ],
       "publish_time": "2026-11-23"
     },
@@ -349,9 +349,9 @@
         }
       ],
       "tags": [
+        "China Consumer Research",
         "Banks and Healthcare",
-        "Co-Head of Asia Pacific Consumer Research and Head of Asia Gaming/Leisure Research",
-        "China Consumer Research"
+        "Co-Head of Asia Pacific Consumer Research and Head of Asia Gaming/Leisure Research"
       ],
       "publish_time": "2026-11-19"
     },
@@ -390,9 +390,9 @@
         }
       ],
       "tags": [
-        "China & HK Equity strategy",
         "Head of China Equity Research and Co-Head of Asia TMT Research",
-        "Head of Asia and Co-Head of Global Emerging Markets Equity Strategy"
+        "Head of Asia and Co-Head of Global Emerging Markets Equity Strategy",
+        "China & HK Equity strategy"
       ],
       "publish_time": "2026-11-25"
     },
@@ -476,20 +476,93 @@
         }
       ],
       "tags": [
-        "Global Index Research",
-        "SC/AN Equity Strategy",
-        "North America Corporate Credit - REITs, Transportation and Sustainable Investing",
-        "European Equity Quantitative Strategy",
-        "EMEA Sustainable Investing Research",
-        "Europe Corporate Credit - Healthcare, Transportation and Sustainable Investing",
         "LatAm Utilities",
-        "Sustainable Investing Research",
+        "SC/AN Equity Strategy",
         "APAC Equity Thematic and Sustainable Investing Research",
-        "Latin America and Brazil Equity Strategy",
+        "Global Quantitative Strategy",
+        "Europe Corporate Credit - Healthcare, Transportation and Sustainable Investing",
+        "Sustainable Investing Research",
+        "North America Corporate Credit - REITs, Transportation and Sustainable Investing",
+        "EMEA Sustainable Investing Research",
         "Clean Energy, Power Infrastructure, and Sustainable Investing",
-        "Global Quantitative Strategy"
+        "Global Index Research",
+        "European Equity Quantitative Strategy",
+        "Latin America and Brazil Equity Strategy"
       ],
       "publish_time": "2026-11-30"
+    },
+    {
+      "platform": "JPM",
+      "doc_id": "GPS-5541635-0",
+      "publication_id": "GPS-5561290-0",
+      "title": "AI Datacenters",
+      "summary": "",
+      "link": "https://markets.jpmorgan.com/research/open?documentId=GPS-5541635-0",
+      "authors": [
+        {
+          "name": "Albert Hung",
+          "team": "Technology - Hardware",
+          "email": "albert.hung@jpmchase.com"
+        },
+        {
+          "name": "Julian Mitchell",
+          "team": "Electrical Equipment & Multi-Industry",
+          "email": "julian.x.mitchell@jpmchase.com"
+        },
+        {
+          "name": "Megan Hsueh",
+          "team": "Technology",
+          "email": "megan.hsueh@jpmorgan.com"
+        },
+        {
+          "name": "James Yang",
+          "team": "Technology - Hardware",
+          "email": "james.yang@jpmchase.com"
+        },
+        {
+          "name": "Gokul Hariharan",
+          "team": "Technology and Telecoms",
+          "email": "gokul.hariharan@jpmorgan.com"
+        },
+        {
+          "name": "Joseph Cardoso",
+          "team": "IT Hardware/ Telecom & Networking Equipment",
+          "email": "joseph.cardoso@jpmchase.com"
+        },
+        {
+          "name": "Chigusa Katoku",
+          "team": "Electrical Equipment & Multi-Industry",
+          "email": "chigusa.katoku@jpmchase.com"
+        },
+        {
+          "name": "Piyush Khaitan",
+          "team": "Electrical Equipment & Multi-Industry",
+          "email": "piyush.khaitan@jpmchase.com"
+        },
+        {
+          "name": "Drew Smith",
+          "team": "Electrical Equipment & Multi-Industry",
+          "email": "drew.d.smith@jpmchase.com"
+        },
+        {
+          "name": "Manmohanpreet Singh",
+          "team": "IT Hardware/ Telecom & Networking Equipment",
+          "email": "manmohanpreet.singh@jpmchase.com"
+        },
+        {
+          "name": "Marc Vitenzon",
+          "team": "IT Hardware/ Telecom & Networking Equipment",
+          "email": "marc.vitenzon@jpmchase.com"
+        }
+      ],
+      "tags": [
+        "IT Hardware/ Telecom & Networking Equipment",
+        "Technology - Hardware",
+        "Technology and Telecoms",
+        "Technology",
+        "Electrical Equipment & Multi-Industry"
+      ],
+      "publish_time": "2026-11-26"
     }
   ]
 }
