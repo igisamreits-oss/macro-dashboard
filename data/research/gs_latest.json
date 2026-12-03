@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T10:33:11.490673+00:00",
+  "fetched_at": "2026-12-03T22:33:10.212919+00:00",
   "items": [
     {
       "platform": "GS",
@@ -51,23 +51,13 @@
       ],
       "tags": [
         "Asset Managers & Capital Mkts",
-        "REITs",
+        "Equity Research Management",
         "P&C, Life Insurance",
-        "Regional Banks & Consumer Fin",
         "Banks",
-        "Equity Research Management"
+        "REITs",
+        "Regional Banks & Consumer Fin"
       ],
       "publish_time": "2026-12-02"
-    },
-    {
-      "platform": "GS",
-      "doc_id": null,
-      "title": "",
-      "summary": "",
-      "link": null,
-      "authors": [],
-      "tags": [],
-      "publish_time": null
     },
     {
       "platform": "GS",
@@ -1242,6 +1232,39 @@
         "REITs"
       ],
       "publish_time": "2026-11-09"
+    },
+    {
+      "platform": "GS",
+      "doc_id": "ef20415d-5c3d-4757-b637-97d62f32060a",
+      "title": "Safehold Inc. (SAFE): 3Q26 Update: Lower volumes amid market volatility offset by buybacks",
+      "summary": "Following 3Q26 earnings, we update our estimates for SAFE. We estimate Core EPS will decline by 5.0% in 2026, impacted by headwinds from SAFE's Park Hotel lease, followed by growth of +5.1% in 2027 given the impact of bu...",
+      "link": "https://marquee.gs.com/content/research/en/reports/2026/11/06/ef20415d-5c3d-4757-b637-97d62f32060a.html",
+      "authors": [
+        {
+          "name": "Caitlin Burrows",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Jeremy Kuhl",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Shailee LNU",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Harrison Slater",
+          "department": "REITs",
+          "division": "Research"
+        }
+      ],
+      "tags": [
+        "REITs"
+      ],
+      "publish_time": "2026-11-06"
     }
   ]
 }
