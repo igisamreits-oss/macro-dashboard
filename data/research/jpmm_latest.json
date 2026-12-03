@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T22:34:25.130878+00:00",
+  "fetched_at": "2026-12-03T10:34:12.182108+00:00",
   "items": [
     {
       "platform": "JPM",
@@ -36,8 +36,8 @@
         }
       ],
       "tags": [
-        "SMid Biotechnology",
-        "Biotechnology - Large Cap"
+        "Biotechnology - Large Cap",
+        "SMid Biotechnology"
       ],
       "publish_time": "2026-11-20"
     },
@@ -191,20 +191,20 @@
         }
       ],
       "tags": [
-        "Head of North America Power, Utilities, Midstream, LNG, and Nuclear",
-        "IT Hardware/ Telecom & Networking Equipment",
-        "Electrical Equipment & Multi-Industry",
-        "Securitized Products & Public Finance Commercial Mortgage-Backed Securities Strategy",
-        "North America Corporate Credit - Distressed, High Yield and Leveraged Loans Strategy",
         "North America Corporate Credit - Investment Grade Strategy",
+        "Semiconductors & Semiconductor Capital Equipment / IT Hardware",
+        "Utilities and Midstream",
+        "IT Hardware/ Telecom & Networking Equipment",
+        "North America Corporate Credit - Electric Utilities",
+        "North America Corporate Credit - Distressed, High Yield and Leveraged Loans Strategy",
+        "North American Corporate Credit – Tech, Media, & Telecom (IG)",
         "North America Corporate Credit - Banks (IG), Nonbank Financials (IG), and Financials (HY)",
         "Co-Head of Global Fundamental Research",
-        "North America Corporate Credit - Energy (HY)",
-        "North America Corporate Credit - Electric Utilities",
-        "Utilities and Midstream",
         "North America Corporate Credit - Technology and Telecommunication Services (HY)",
-        "Semiconductors & Semiconductor Capital Equipment / IT Hardware",
-        "North American Corporate Credit – Tech, Media, & Telecom (IG)"
+        "Securitized Products & Public Finance Commercial Mortgage-Backed Securities Strategy",
+        "Electrical Equipment & Multi-Industry",
+        "Head of North America Power, Utilities, Midstream, LNG, and Nuclear",
+        "North America Corporate Credit - Energy (HY)"
       ],
       "publish_time": "2026-11-23"
     },
@@ -354,9 +354,9 @@
         }
       ],
       "tags": [
+        "Co-Head of Asia Pacific Consumer Research and Head of Asia Gaming/Leisure Research",
         "Banks and Healthcare",
-        "China Consumer Research",
-        "Co-Head of Asia Pacific Consumer Research and Head of Asia Gaming/Leisure Research"
+        "China Consumer Research"
       ],
       "publish_time": "2026-11-19"
     },
@@ -481,20 +481,111 @@
         }
       ],
       "tags": [
-        "Global Index Research",
         "Sustainable Investing Research",
-        "Clean Energy, Power Infrastructure, and Sustainable Investing",
-        "Latin America and Brazil Equity Strategy",
-        "APAC Equity Thematic and Sustainable Investing Research",
-        "Europe Corporate Credit - Healthcare, Transportation and Sustainable Investing",
-        "North America Corporate Credit - REITs, Transportation and Sustainable Investing",
-        "EMEA Sustainable Investing Research",
         "LatAm Utilities",
-        "Global Quantitative Strategy",
+        "European Equity Quantitative Strategy",
         "SC/AN Equity Strategy",
-        "European Equity Quantitative Strategy"
+        "Clean Energy, Power Infrastructure, and Sustainable Investing",
+        "APAC Equity Thematic and Sustainable Investing Research",
+        "Global Index Research",
+        "North America Corporate Credit - REITs, Transportation and Sustainable Investing",
+        "Global Quantitative Strategy",
+        "Latin America and Brazil Equity Strategy",
+        "EMEA Sustainable Investing Research",
+        "Europe Corporate Credit - Healthcare, Transportation and Sustainable Investing"
       ],
       "publish_time": "2026-11-30"
+    },
+    {
+      "platform": "JPM",
+      "doc_id": "GPS-5538170-0",
+      "publication_id": "GPS-5566109-0",
+      "title": "Sunway Construction",
+      "summary": "",
+      "link": "https://markets.jpmorgan.com/research/open?documentId=GPS-5538170-0",
+      "authors": [
+        {
+          "name": "Yen Voo, CFA, CA",
+          "team": "Head of Malaysia Research, Healthcare, Construction, Consumer and Conglomerates",
+          "email": "yen.voo@jpmorgan.com"
+        },
+        {
+          "name": "Samuel Tan",
+          "team": "ASEAN Tech Hardware / Technology",
+          "email": "samuel.tan@jpmorgan.com"
+        },
+        {
+          "name": "Karen Li, CFA",
+          "team": "Infrastructure, Industrials & Transport",
+          "email": "karen.yy.li@jpmorgan.com"
+        }
+      ],
+      "tags": [
+        "ASEAN Tech Hardware / Technology",
+        "Infrastructure, Industrials & Transport",
+        "Head of Malaysia Research, Healthcare, Construction, Consumer and Conglomerates"
+      ],
+      "publish_time": "2026-11-20"
+    },
+    {
+      "platform": "JPM",
+      "doc_id": "GPS-5548137-0",
+      "publication_id": "GPS-5566109-0",
+      "title": "Asia Tech",
+      "summary": "",
+      "link": "https://markets.jpmorgan.com/research/open?documentId=GPS-5548137-0",
+      "authors": [
+        {
+          "name": "Gokul Hariharan",
+          "team": "Technology and Telecoms",
+          "email": "gokul.hariharan@jpmorgan.com"
+        },
+        {
+          "name": "Jennifer Hsieh",
+          "team": "Technology",
+          "email": "jennifer.hsieh@jpmorgan.com"
+        },
+        {
+          "name": "David Chou",
+          "team": "Technology",
+          "email": "david.chou@jpmorgan.com"
+        }
+      ],
+      "tags": [
+        "Technology and Telecoms",
+        "Technology"
+      ],
+      "publish_time": "2026-11-22"
+    },
+    {
+      "platform": "JPM",
+      "doc_id": "GPS-5553918-0",
+      "publication_id": "GPS-5566109-0",
+      "title": "Asia Tech",
+      "summary": "",
+      "link": "https://markets.jpmorgan.com/research/open?documentId=GPS-5553918-0",
+      "authors": [
+        {
+          "name": "Gokul Hariharan",
+          "team": "Technology and Telecoms",
+          "email": "gokul.hariharan@jpmorgan.com"
+        },
+        {
+          "name": "Jennifer Hsieh",
+          "team": "Technology",
+          "email": "jennifer.hsieh@jpmorgan.com"
+        },
+        {
+          "name": "David Chou",
+          "team": "Technology",
+          "email": "david.chou@jpmorgan.com"
+        }
+      ],
+      "tags": [
+        "Technology and Telecoms",
+        "Technology"
+      ],
+      "publish_time": "2026-11-24"
     },
     {
       "platform": "JPM",
@@ -561,11 +652,11 @@
         }
       ],
       "tags": [
-        "Technology - Hardware",
-        "IT Hardware/ Telecom & Networking Equipment",
-        "Electrical Equipment & Multi-Industry",
         "Technology",
-        "Technology and Telecoms"
+        "IT Hardware/ Telecom & Networking Equipment",
+        "Technology and Telecoms",
+        "Electrical Equipment & Multi-Industry",
+        "Technology - Hardware"
       ],
       "publish_time": "2026-11-26"
     }
