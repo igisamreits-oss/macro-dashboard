@@ -1,6 +1,67 @@
 {
-  "fetched_at": "2026-12-04T10:33:08.220920+00:00",
+  "fetched_at": "2026-12-07T10:33:08.512273+00:00",
   "items": [
+    {
+      "platform": "GS",
+      "doc_id": "43122f05-ecc3-45b6-a160-02f6c36e6b41",
+      "title": "Americas Healthcare REITs: Flu season off to a record start, how much does it matter?",
+      "summary": "The flu season is off to its earliest start on record. Season-to-date hospitalizations among people 65+ year olds is running at 67 per 100k, above the prior '22-'23 record (49 per 100k), which saw the weakest winter SHOP...",
+      "link": "https://marquee.gs.com/content/research/en/reports/2026/12/07/43122f05-ecc3-45b6-a160-02f6c36e6b41.html",
+      "authors": [
+        {
+          "name": "Julien Blouin",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Ryan Treais",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Shikhar Gupta",
+          "department": "REITs",
+          "division": "Research"
+        }
+      ],
+      "tags": [
+        "REITs"
+      ],
+      "publish_time": "2026-12-07"
+    },
+    {
+      "platform": "GS",
+      "doc_id": "5fd7a1ca-c4f4-44c3-807f-16032647df4e",
+      "title": "Americas Real Estate: REITs: Model Updates: HPP, SAFE, BNL, GLPI",
+      "summary": "Here we update our models and estimates for HPP, SAFE, BNL and GLPI, and revise price targets for HPP and SAFE.",
+      "link": "https://marquee.gs.com/content/research/en/reports/2026/12/04/5fd7a1ca-c4f4-44c3-807f-16032647df4e.html",
+      "authors": [
+        {
+          "name": "Caitlin Burrows",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Jeremy Kuhl",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Shailee LNU",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Harrison Slater",
+          "department": "REITs",
+          "division": "Research"
+        }
+      ],
+      "tags": [
+        "REITs"
+      ],
+      "publish_time": "2026-12-04"
+    },
     {
       "platform": "GS",
       "doc_id": "c9464429-9275-4e44-818b-9394957e3a9f",
@@ -50,24 +111,14 @@
         }
       ],
       "tags": [
-        "REITs",
-        "Regional Banks & Consumer Fin",
+        "Banks",
         "P&C, Life Insurance",
         "Information Services",
+        "REITs",
         "Asset Managers & Capital Mkts",
-        "Banks"
+        "Regional Banks & Consumer Fin"
       ],
       "publish_time": "2026-12-04"
-    },
-    {
-      "platform": "GS",
-      "doc_id": null,
-      "title": "",
-      "summary": "",
-      "link": null,
-      "authors": [],
-      "tags": [],
-      "publish_time": null
     },
     {
       "platform": "GS",
@@ -118,12 +169,12 @@
         }
       ],
       "tags": [
-        "REITs",
-        "Regional Banks & Consumer Fin",
-        "P&C, Life Insurance",
+        "Equity Research Management",
         "Banks",
+        "P&C, Life Insurance",
+        "REITs",
         "Asset Managers & Capital Mkts",
-        "Equity Research Management"
+        "Regional Banks & Consumer Fin"
       ],
       "publish_time": "2026-12-02"
     },
@@ -1226,39 +1277,6 @@
         },
         {
           "name": "Shailee LNU",
-          "department": "REITs",
-          "division": "Research"
-        }
-      ],
-      "tags": [
-        "REITs"
-      ],
-      "publish_time": "2026-11-10"
-    },
-    {
-      "platform": "GS",
-      "doc_id": "92912833-80d8-400e-885f-0a16186ae904",
-      "title": "Lineage Inc. (LINE): 3Q26 First Take: Low quality AFFO beat in 3Q and '26 guidance shifts",
-      "summary": "LINE reported AFFO/share of $0.73, which was +17.7%/+5.8% above the GS/FactSet consensus estimates of $0.62/$0.69. The beat versus our forecast was primarily driven by lower maintenance capex, lower G&A, and better than feared GIS NOI.",
-      "link": "https://marquee.gs.com/content/research/en/reports/2026/11/10/92912833-80d8-400e-885f-0a16186ae904.html",
-      "authors": [
-        {
-          "name": "Caitlin Burrows",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Jeremy Kuhl",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Shailee LNU",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Harrison Slater",
           "department": "REITs",
           "division": "Research"
         }
