@@ -1,6 +1,238 @@
 {
-  "fetched_at": "2026-12-07T10:32:08.933743+00:00",
+  "fetched_at": "2026-12-07T22:32:15.835045+00:00",
   "items": [
+    {
+      "platform": "Citi",
+      "doc_id": "30484282",
+      "title": "Global Asset Allocation: House Views for 2027",
+      "summary": "Our 2027 economic base case is positive, with inflation falling and growth stable. Oil likely will end the year lower, and the Fed may pause after two more hikes, possibly turning dovish later — overall a good environment for both equities and bonds. But uncertainty is very high.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0Mjgy",
+      "tags": [
+        "Model Portfolio",
+        "Cross Asset Strategy",
+        "Flagship",
+        "Global Asset Allocation",
+        "Macro Strategy"
+      ],
+      "publish_time": "2026-12-07 13:33",
+      "thumbnail": "https://ir.citi.com/LIXrtNCBlRxxV1QU_y0s3B_SnjMwkt8911LlJj48tpZoxmIkEFibpROQeH2967eP9hiBzqc6rdHFj-3uOfD1SA%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30484585",
+      "title": "Global Theme Machine: Rankings Vs. Returns",
+      "summary": "November's drawdown was cushioned by the Theme Machine’s top-quintile basket (-1.1%) beating MSCI World (-3.1%). Healthcare-linked theme rankings improved, lifted by stronger momentum rankings. November's top themes were Beautiful People and Global Tourism, with Fossil Fuels at the bottom.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0NTg1",
+      "tags": [
+        "Global Theme Machine",
+        "Theme Investing",
+        "Model Portfolio"
+      ],
+      "publish_time": "2026-12-07 14:44",
+      "thumbnail": "https://ir.citi.com/GYGMmCJR3BOfw3zXzE1dsyU5cB_w7ZZuUdm2WVUF70amaRm9SleZ37jxwzJ3hn4PJ-h7Y8tOEG1VfeeLI9UBIw%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30484419",
+      "title": "The Speculative Grade Beat: 2027 AI Financing Outlook",
+      "summary": "In 2027 we see the central question about AI financing shifting from the availability of capital to whether AI can deliver returns that justify it. Fundamental validation will likely determine the AI financing's sustainability; financial innovation should reshape its funding architecture.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0NDE5",
+      "tags": [
+        "The Speculative Grade Beat",
+        "Flagship",
+        "Artificial Intelligence (AI)",
+        "Annual Outlook",
+        "Cross Asset Strategy",
+        "Macro Strategy"
+      ],
+      "publish_time": "2026-12-07 10:38",
+      "thumbnail": "https://ir.citi.com/meShz-DQZlO1z30_f1N7q6zr66JlzVspxGRtyTsSLP0mdYF7qJLKfsi42KD3EZJNuYxjSa5L9yTwujzxndGJsg%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30484330",
+      "title": "FOMC Preview: “Interrogating Reality”",
+      "summary": "Recent core inflation surprises mean hawkish risks for Wednesday’s Fed meeting; we expect a 25-basis-point hike, with another in January. But the reality is that the U.S. economy is highly dependent on AI investment that's in turn highly dependent on the availability and cost of funding.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0MzMw",
+      "tags": [
+        "Central Banks",
+        "Economic Analysis",
+        "Economic Forecast",
+        "U.S. Economics",
+        "Monetary Policy",
+        "Inflation",
+        "Artificial Intelligence (AI)"
+      ],
+      "publish_time": "2026-12-04 16:51",
+      "thumbnail": "https://ir.citi.com/MVZXEs7UALeAxpxN8pmUjc8BXmatTeRjILAI0xBG5IjSqbH0zHkJ2bd8gJtDwJjugiIbm8eANw2JZ2gubr_DVA%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30484424",
+      "title": "Latin America Economic Outlook & Strategy: 2027 Outlook",
+      "summary": "We forecast Latin America growth of 1.7% in 2027, with a less supportive backdrop of oil, a tightening Fed, and growth rotating away from Brazil and Colombia. We see three themes defining the year: fiscal consolidation, late-cycle monetary policy, and Argentina's presidential election.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0NDI0",
+      "tags": [
+        "Latin America Economic Outlook & Strategy",
+        "Macro Strategy",
+        "Economic Growth",
+        "Annual Outlook",
+        "Central Banks",
+        "Monetary Policy",
+        "Elections",
+        "Inflation",
+        "Emerging Markets",
+        "Economic Analysis",
+        "Economic Forecast",
+        "Flagship"
+      ],
+      "publish_time": "2026-12-07 07:54",
+      "thumbnail": "https://ir.citi.com/Obu8iiSLCiIsMyFsSZ9HuelDwl-NgKS7KUQ0X8VhiQNEzA0WXZonLzrQc7tLMYk_gRX1Cg-Pr1n0O4QyqgSrXw%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30484004",
+      "title": "Argentina Economics: The Ambulance Dilemma",
+      "summary": "Argentina faces a strategic dilemma ahead of next October's elections: strictly maintain orthodox discipline or ease macroeconomic constraints to bolster short-term activity. It's a choice we liken to the \"Ambulance Dilemma.\" In this note, we discuss the critical crossroads we see ahead.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0MDA0",
+      "tags": [
+        "Argentina Economics",
+        "Elections",
+        "Economic Analysis",
+        "Emerging Markets"
+      ],
+      "publish_time": "2026-12-07 14:23",
+      "thumbnail": "https://ir.citi.com/kpYSt5E66uf_xqv8CRESNnEpdDmKYpfzPI2jHzd8Q7_4tMlgrrsUuWc3Nj2WXNlLUuFEQ9mRtQUGC13PBenL3A%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30484590",
+      "title": "Global FX Strategy: Real Money Buying Could Keep USD Overvalued",
+      "summary": "We flagged that EURUSD's recent undervaluation had closely tracked real money flows (EUR selling, USD buying) despite relatively stable fundamentals. The residual on our DXY fair-value model suggests a similar dynamic has been occurring over 2026. We consider the implications herein.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0NTkw",
+      "tags": [
+        "Global FX Strategy",
+        "Central Banks",
+        "Monetary Strategy",
+        "Macro Strategy"
+      ],
+      "publish_time": "2026-12-07 11:01",
+      "thumbnail": "https://ir.citi.com/VfIsRV0ExCiVMjssI18ins7eCZztHVKliwcS1aL1PsV88N0YLQ9PK72qq8ps7PnRg_faPixZkjt5l_l_BM5wLg%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30484384",
+      "title": "For NVIDIA, Governance Trumps Fundamentals (For Now)",
+      "summary": "NVIDIA delayed its 10-Q filing after an investigation uncovered material weaknesses in internal controls, as discussed herein. We see this as a governance and compliance overhang rather than an operational or earnings issue. We're lowering estimates and reduce our target price to $190.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0Mzg0",
+      "tags": [
+        "Semiconductors",
+        "Target Price Change",
+        "Estimate Change"
+      ],
+      "publish_time": "2026-12-06 17:29",
+      "thumbnail": "https://ir.citi.com/352ilD8dzPeGG8zpxtTEB1lv5Yd_poqX2OxUhz2jvTxyjIuPIPS8K0AWYowLck6xwgW_HSz20F7pzULWAbJCXg%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30484224",
+      "title": "European Credit Insights: 2027 Outlook",
+      "summary": "We expect positive returns in 2027, supported by elevated yields and carry. However, decompression and dispersion should continue beneath the surface. As the cycle moves toward its late stage, we favor selective beta through fundamentally supported cyclicals and subordinated debt.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0MjI0",
+      "tags": [
+        "Credit Analysis",
+        "Annual Outlook"
+      ],
+      "publish_time": "2026-12-07 02:00",
+      "thumbnail": "https://ir.citi.com/g2QFmNUys78t7KO7G__E8_LivZvGd56DP_p72kGulCug-e5-KUd_4mwmLJgVFf-8oasseUvYfdflMHd6PPIz4A%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30484411",
+      "title": "Natural Gas Equity Biweekly: El Niño Winter Impact Not So Super?",
+      "summary": "A potential \"Super El Niño\" has meant a bearish overhang for natural gas stocks, but winter forecasts haven’t been as warm as expected. Even if the winter just leans warm, the already well-supplied gas market seems unlikely to normalize, and pricing headwinds could persist into 2027.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0NDEx",
+      "tags": [
+        "El Niño",
+        "Energy Storage",
+        "Oil & Gas Exploration and Production"
+      ],
+      "publish_time": "2026-12-07 05:00",
+      "thumbnail": "https://ir.citi.com/3bW9lz2Y-_3rIIadKkLmwWYd7axD5k7-MzlnGApHL_zirQQLoEBRra8cSjL6YJEMfCo4vwAVvaewT2SCTl10_w%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30484281",
+      "title": "U.S. Music Royalties: 2027 Will Be Busy",
+      "summary": "2027 looks like a busy year for U.S. music royalties. We expect four key decisions to be settled, as discussed in this note, and see some risk to music distributors, including Spotify and SiriusXM, along with some benefit to music labels, such as Universal Music and Warner Music.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0Mjgx",
+      "tags": [
+        "Interactive Media & Entertainment",
+        "Deep Dive"
+      ],
+      "publish_time": "2026-12-06 20:00",
+      "thumbnail": "https://ir.citi.com/AAW9UQxaPtoKvCoG7_Y90tf-Q0j7m39WxilGRynShCX9ItYK2trKzlBFo_Zi0Z1tr_G2D93-7SBQP9vtqLeDkA%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30484396",
+      "title": "MedTech: Global Healthcare Conference Takeaways",
+      "summary": "We offer Medtech takeaways from our Global Healthcare Conference in Miami. We walked away particularly encouraged by our meetings with Alcon and Demant. We present analysis of what struck us about our conversations with those two names as well as more insights from Miami in this note.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0Mzk2",
+      "tags": [
+        "Corporate Events/Special Situations",
+        "Inflation",
+        "MedTech",
+        "Pharmaceuticals",
+        "Healthcare Services"
+      ],
+      "publish_time": "2026-12-07 00:00",
+      "thumbnail": "https://ir.citi.com/k3WIfNe_UGMDM97LWSq5Hm5pHWSq8cMzW_HTmAljdgf-EmCaaUyPBokAoR5QI-NVORfxbeBXP62F-bcJkFgb4Q%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30484520",
+      "title": "World Radar Screen: December Update",
+      "summary": "The World Radar Screen struggled in November, with the MSCI World long-short spread declining 8.1% as sharp losses among top-ranked stocks outweighed limited protection from the short book. Year to date, Emerging Markets, AC World, Japan and Asia ex Japan remain positive.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0NTIw",
+      "tags": [
+        "World Radar Screen",
+        "Model Portfolio"
+      ],
+      "publish_time": "2026-12-07 07:34",
+      "thumbnail": "https://ir.citi.com/EHJURnhZ6Xpq-VnLwTQXc9Q1Fd8UR0iOQDl0fNz8CbkpZLP64ZUVbZdPxm2qpnto82DJi2Xjx75rfLriZfpaYQ%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30484515",
+      "title": "Africa Weekly: When and How to Ease Monetary Policy",
+      "summary": "We discuss whether the Bank of Ghana and the Bank of Zambia decided to ease monetary policy too aggressively in the second half of 2026, given how inflation dynamics may play out in 2027.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0NTE1",
+      "tags": [
+        "Monetary Policy",
+        "Central Banks",
+        "Africa Economics & Strategy Weekly",
+        "Inflation"
+      ],
+      "publish_time": "2026-12-07 08:12",
+      "thumbnail": "https://ir.citi.com/niXgcDJ0cjTppQfm1km_94ewSlgn7deDJ9R00tGai3aC1H16v5dYWGkv64St0a9iPX_IZC1hZxuDYEUrPeAn1A%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30484305",
+      "title": "U.S. Rates Weekly: Bearish Asymmetry",
+      "summary": "We still see upside asymmetries for yields despite the soft NFP print. The Fed will likely focus on the inflation side of its mandate, bringing upside risks to the 2027 dot plot. We offer suggested tactics and look at possible spillover effects if there's another yen intervention.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0MzA1",
+      "tags": [
+        "Relative Value",
+        "Trade Idea",
+        "Central Banks",
+        "Flagship",
+        "U.S. Rates Weekly"
+      ],
+      "publish_time": "2026-12-04 16:45",
+      "thumbnail": "https://ir.citi.com/W1-tjMva20BWShqPyPAevSEnKWgI4NShPu7sCjn5tCF7_0chClQaouS97VgYZlOcJSLHnm0emDaXDWT5U6IgIQ%3D%3D"
+    },
     {
       "platform": "Citi",
       "doc_id": "30483478",
@@ -638,90 +870,6 @@
       ],
       "publish_time": "2026-11-30 09:54",
       "thumbnail": "https://ir.citi.com/OuMSHtOwxwlDg3lwXX0ZpJpDwxvlDa0zi-ZNw9TcQauNlhWjYrwG7b6jL9M8X9R7UnIGS2paZLNkNIHvU819Sw%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30482808",
-      "title": "We're Upgrading Sanofi to Buy",
-      "summary": "We're upgrading Sanofi to Buy and raising our target price to €120. After several pipeline disappointments saw the stock derate, we think Sanofi is getting back on track under its new CEO: It's rationalized the pipeline, expanded the Regeneron alliance and agreed to acquire Insmed.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyODA4",
-      "tags": [
-        "Rating Change",
-        "Target Price Change",
-        "Pharmaceuticals"
-      ],
-      "publish_time": "2026-11-30 00:00",
-      "thumbnail": "https://ir.citi.com/_iDAQuQ-csQaEhO9mjFuLKQwhqlP8IX4Pcn3DQVNkcNgQ815GdVYpGwdFa_-tW5J3C4IZ5xCKWmYV1s0jRA6jw%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30482322",
-      "title": "Thailand Equity Strategy: 2027 Outlook",
-      "summary": "Thailand enters 2027 with moderate index upside but meaningful opportunities beneath the surface. We forecast GDP growth of 2.0% and set a 1,650 SET target. We favor companies with visible execution, resilient cash flows and structural growth exposure. We also note our preferred sectors.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyMzIy",
-      "tags": [
-        "Annual Outlook",
-        "Emerging Markets",
-        "Market Forecasts",
-        "Macro Strategy",
-        "Diversified Utilities",
-        "Oil & Gas Exploration and Production",
-        "Oil & Gas Equipment and Services",
-        "Oil & Gas Refiners and Marketers",
-        "Electrical Equipment",
-        "Airlines",
-        "Airports",
-        "Economic Growth"
-      ],
-      "publish_time": "2026-11-29 17:00",
-      "thumbnail": "https://ir.citi.com/zwiQEwdhjxRLNQ6u_huTSudUmNGF3WvSp5W4kqTaZQy9w3h2HAuDi9eZUGls_rgBFm7LC_G9O5VVWfI9GGBGMw%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30482815",
-      "title": "U.S. Machinery: Thoughts on Data-Center Delays",
-      "summary": "Constraints on data-center construction predate the midterms and have been driven not only by regulations but also by bottlenecks in power, equipment, labor, and financing. We continue to think data-center delays are only likely to elongate the construction upcycle.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyODE1",
-      "tags": [
-        "Artificial Intelligence (AI)",
-        "Regulation",
-        "Elections",
-        "Machinery"
-      ],
-      "publish_time": "2026-11-30 04:00",
-      "thumbnail": "https://ir.citi.com/NNfVgPEfU4IgI26eEXQGRSYrYjCj62QxbQmZ6nwmoZVy0kKHzugejOTb_S1LTkS5LbhdltKXr7lFJMAy3FdjkQ%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30482887",
-      "title": "ASEAN Equity Strategy: From Oil Shock to Rate Shock",
-      "summary": "Since June, the shock has moved from oil to rates. Malaysia moves to first in our preferences, for reasons we explore herein. The rest of our top five: Indonesia, Thailand, Singapore and the Philippines. We look at factors informing our analysis, from AI chips to El Niño and rice prices.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyODg3",
-      "tags": [
-        "Macro Strategy",
-        "Geopolitics",
-        "Model Portfolio",
-        "Emerging Markets Consumption",
-        "Diversified Banks",
-        "Auto Manufacturers"
-      ],
-      "publish_time": "2026-11-30 07:56",
-      "thumbnail": "https://ir.citi.com/PRjkVgTyHK1WfXBV2Y86t9_okASo8Lahjy2D2Kk0eVn2oB5higiQdgWxi8bHKEwT-yfvqrbvScw5j_spKVQ3LA%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30482968",
-      "title": "Soft China PMIs Raise Stakes for Policy Pivot",
-      "summary": "China's November data suggest the cyclical stabilization seen since late summer is stalling, as manufacturing PMI remained in contraction and production saw weak demand. Hints about a hoped-for policy pivot could come at the year-end Politburo meeting and Central Economic Work Conference.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDgyOTY4",
-      "tags": [
-        "Economic Analysis",
-        "Economic Growth",
-        "Fiscal Policy",
-        "China Economics"
-      ],
-      "publish_time": "2026-11-29 23:25",
-      "thumbnail": "https://ir.citi.com/K2gIeiier3cwMaerSABf_0ZhP83RFgnh0Xs17UNA4Cwj_tapEHa2mcePvQIHec8Afyt6Cv8wir5lYTpNB__mKA%3D%3D"
     }
   ]
 }
