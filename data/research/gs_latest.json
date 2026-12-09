@@ -1,6 +1,39 @@
 {
-  "fetched_at": "2026-12-08T22:34:01.396815+00:00",
+  "fetched_at": "2026-12-09T10:33:09.926315+00:00",
   "items": [
+    {
+      "platform": "GS",
+      "doc_id": "9c3d51f5-6772-4f91-83ff-bcf18839ec94",
+      "title": "Simon Property Group (SPG): Financial Services Conference — Key Takeaways",
+      "summary": "On 12/8, we hosted SPG management at the GS Financial Services Conference for a fireside chat. During the chat, we discussed consumer and recent traffic/sales trends, SPG's growth drivers, leasing and the tenant watchlis...",
+      "link": "https://marquee.gs.com/content/research/en/reports/2026/12/09/9c3d51f5-6772-4f91-83ff-bcf18839ec94.html",
+      "authors": [
+        {
+          "name": "Caitlin Burrows",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Jeremy Kuhl",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Harrison Slater",
+          "department": "REITs",
+          "division": "Research"
+        },
+        {
+          "name": "Shailee LNU",
+          "department": "REITs",
+          "division": "Research"
+        }
+      ],
+      "tags": [
+        "REITs"
+      ],
+      "publish_time": "2026-12-09"
+    },
     {
       "platform": "GS",
       "doc_id": "8a4c1271-ebab-479f-83d6-2e3c75d99554",
@@ -144,12 +177,12 @@
         }
       ],
       "tags": [
-        "REITs",
-        "Regional Banks & Consumer Fin",
-        "Asset Managers & Capital Mkts",
-        "Information Services",
         "P&C, Life Insurance",
-        "Banks"
+        "Regional Banks & Consumer Fin",
+        "Information Services",
+        "Asset Managers & Capital Mkts",
+        "Banks",
+        "REITs"
       ],
       "publish_time": "2026-12-04"
     },
@@ -202,12 +235,12 @@
         }
       ],
       "tags": [
-        "REITs",
+        "P&C, Life Insurance",
         "Regional Banks & Consumer Fin",
         "Asset Managers & Capital Mkts",
-        "P&C, Life Insurance",
-        "Equity Research Management",
-        "Banks"
+        "Banks",
+        "REITs",
+        "Equity Research Management"
       ],
       "publish_time": "2026-12-02"
     },
@@ -1257,34 +1290,6 @@
         "REITs"
       ],
       "publish_time": "2026-11-11"
-    },
-    {
-      "platform": "GS",
-      "doc_id": "c38e62ec-659b-41ff-b0f1-b1e847477379",
-      "title": "National Healthcare Properties Inc. (NHP): Management Meeting Takeaways; Board Refresh; Supply and Demand Deep Dive",
-      "summary": "Following our meeting with NHP management on November 9, 2026, we share key takeaways from the meeting, highlight positive recent developments at the board level, and provide a granular radial analysis shedding light on ...",
-      "link": "https://marquee.gs.com/content/research/en/reports/2026/11/10/c38e62ec-659b-41ff-b0f1-b1e847477379.html",
-      "authors": [
-        {
-          "name": "Julien Blouin",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Ryan Treais",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Shikhar Gupta",
-          "department": "REITs",
-          "division": "Research"
-        }
-      ],
-      "tags": [
-        "REITs"
-      ],
-      "publish_time": "2026-11-10"
     }
   ]
 }
