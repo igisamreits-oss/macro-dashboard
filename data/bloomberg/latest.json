@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T22:31:21.268633+00:00",
+  "fetched_at": "2026-12-10T10:31:11.369926+00:00",
   "stats": {
     "total": 80,
     "success": 80,
@@ -45,7 +45,7 @@
     "eu_hicp_yoy": {
       "actual": 3.7,
       "prior": 4.0,
-      "consensus": null,
+      "consensus": 3.7,
       "release_date": "2026-11-30",
       "actual_release_date": "2026-12-01",
       "next_release_date": "2026-12-17",
@@ -271,7 +271,7 @@
       "consensus": 3.65,
       "release_date": "2026-11-30",
       "actual_release_date": "2026-12-09",
-      "next_release_date": "2026-12-10",
+      "next_release_date": "2027-01-13",
       "next_release_time": "00:00"
     },
     "us_case_shiller_yoy": {
@@ -529,73 +529,73 @@
     },
     "uk_pol_sonia": {
       "value": 3.9856,
-      "change_1d": -0.0001,
-      "as_of": "2026-12-08"
-    },
-    "eu_pol_estr": {
-      "value": 2.446,
-      "change_1d": 0.001,
-      "as_of": "2026-12-08"
-    },
-    "kr_pol_cd91": {
-      "value": 3.41,
       "change_1d": 0.0,
       "as_of": "2026-12-09"
     },
+    "eu_pol_estr": {
+      "value": 2.444,
+      "change_1d": -0.002,
+      "as_of": "2026-12-09"
+    },
+    "kr_pol_cd91": {
+      "value": 3.42,
+      "change_1d": 0.01,
+      "as_of": "2026-12-10"
+    },
     "sg_pol_sora": {
-      "value": 1.6252,
-      "change_1d": 0.0857,
-      "as_of": "2026-12-08"
+      "value": 1.5944,
+      "change_1d": -0.0308,
+      "as_of": "2026-12-09"
     },
     "hk_pol_hibor3m": {
-      "value": 3.6261,
-      "change_1d": 0.0308,
-      "as_of": "2026-12-09"
+      "value": 3.6502,
+      "change_1d": 0.0242,
+      "as_of": "2026-12-10"
     },
     "se_pol_stib3m": {
-      "value": 2.266,
-      "change_1d": -0.005,
-      "as_of": "2026-12-08"
+      "value": 2.289,
+      "change_1d": 0.023,
+      "as_of": "2026-12-09"
     },
     "us_be_10y": {
-      "value": 2.1368,
-      "change_1d": 0.0022,
-      "as_of": "2026-12-09"
+      "value": 2.1378,
+      "change_1d": 0.001,
+      "as_of": "2026-12-10"
     },
     "uk_be_10y": {
-      "value": 3.175,
-      "change_1d": 0.02,
-      "as_of": "2026-12-09"
+      "value": 3.168,
+      "change_1d": -0.007,
+      "as_of": "2026-12-10"
     },
     "eu_be_10y": {
-      "value": 1.249,
-      "change_1d": -0.008,
-      "as_of": "2026-12-09"
+      "value": 1.232,
+      "change_1d": -0.017,
+      "as_of": "2026-12-10"
     },
     "de_be_10y": {
-      "value": 1.8678,
-      "change_1d": -0.0056,
-      "as_of": "2026-12-09"
+      "value": 1.8616,
+      "change_1d": -0.0062,
+      "as_of": "2026-12-10"
     },
     "fr_be_10y": {
-      "value": 1.92,
+      "value": 1.918,
       "change_1d": -0.002,
-      "as_of": "2026-12-09"
+      "as_of": "2026-12-10"
     },
     "au_be_10y": {
-      "value": 2.095,
-      "change_1d": -0.061,
-      "as_of": "2026-12-09"
+      "value": 2.083,
+      "change_1d": -0.006,
+      "as_of": "2026-12-10"
     },
     "jp_be_10y": {
-      "value": 1.74,
-      "change_1d": -0.03,
-      "as_of": "2026-12-09"
+      "value": 1.755,
+      "change_1d": 0.015,
+      "as_of": "2026-12-10"
     },
     "se_be_10y": {
-      "value": 1.905,
+      "value": 1.903,
       "change_1d": -0.002,
-      "as_of": "2026-12-09"
+      "as_of": "2026-12-10"
     },
     "us_mort_30y": {
       "value": 7.21,
@@ -606,38 +606,38 @@
   "central_banks": {
     "fomc": {
       "rate": 4.25,
-      "consensus_rate": 4.25,
-      "implied_1y": 4.6495,
+      "consensus_rate": null,
+      "implied_1y": 4.6505,
       "next_meeting": null
     },
     "ecb": {
       "rate": 2.5,
       "consensus_rate": 2.75,
-      "implied_1y": 2.9032,
+      "implied_1y": 2.914,
       "next_meeting": null
     },
     "boe": {
       "rate": 4.0,
-      "consensus_rate": null,
-      "implied_1y": 4.68,
+      "consensus_rate": 4.25,
+      "implied_1y": 4.6872,
       "next_meeting": null
     },
     "rba": {
       "rate": 4.85,
       "consensus_rate": null,
-      "implied_1y": 4.765,
+      "implied_1y": 4.7785,
       "next_meeting": null
     },
     "boj": {
       "rate": 1.25,
       "consensus_rate": null,
-      "implied_1y": 1.675,
+      "implied_1y": 1.6875,
       "next_meeting": null
     },
     "boc": {
       "rate": 2.75,
-      "consensus_rate": 2.75,
-      "implied_1y": 3.045,
+      "consensus_rate": null,
+      "implied_1y": 3.048,
       "next_meeting": null
     }
   }
