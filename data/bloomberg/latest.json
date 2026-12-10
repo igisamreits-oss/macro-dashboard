@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T10:31:11.369926+00:00",
+  "fetched_at": "2026-12-10T22:31:28.645227+00:00",
   "stats": {
     "total": 80,
     "success": 80,
@@ -8,19 +8,19 @@
   "indicators": {
     "us_cpi_yoy": {
       "actual": 3.7,
-      "prior": 3.4,
-      "consensus": 3.6,
-      "release_date": "2026-09-30",
-      "actual_release_date": "2026-10-14",
+      "prior": 3.7,
+      "consensus": 3.7,
+      "release_date": "2026-11-30",
+      "actual_release_date": "2026-12-10",
       "next_release_date": "2026-12-10",
       "next_release_time": "22:30"
     },
     "us_core_cpi_yoy": {
-      "actual": 2.6,
-      "prior": 2.4,
-      "consensus": 2.5,
-      "release_date": "2026-09-30",
-      "actual_release_date": "2026-10-14",
+      "actual": 2.9,
+      "prior": 2.6,
+      "consensus": 2.9,
+      "release_date": "2026-11-30",
+      "actual_release_date": "2026-12-10",
       "next_release_date": "2026-12-10",
       "next_release_time": "22:30"
     },
@@ -109,7 +109,7 @@
       "actual": 2.2,
       "prior": null,
       "consensus": null,
-      "release_date": "2026-12-10",
+      "release_date": "2026-12-11",
       "source": "bdp"
     },
     "jp_cpi_yoy": {
@@ -413,7 +413,7 @@
       "actual": 42.7,
       "prior": null,
       "consensus": null,
-      "release_date": "2026-12-10",
+      "release_date": "2026-12-11",
       "source": "bdp"
     },
     "se_consumer_conf": {
@@ -520,12 +520,12 @@
     "us_pol_sofr": {
       "value": 3.91,
       "change_1d": 0.0,
-      "as_of": "2026-12-08"
+      "as_of": "2026-12-09"
     },
     "ca_pol_corra": {
       "value": 2.5,
       "change_1d": 0.0,
-      "as_of": "2026-12-08"
+      "as_of": "2026-12-09"
     },
     "uk_pol_sonia": {
       "value": 3.9856,
@@ -558,33 +558,33 @@
       "as_of": "2026-12-09"
     },
     "us_be_10y": {
-      "value": 2.1378,
-      "change_1d": 0.001,
-      "as_of": "2026-12-10"
-    },
-    "uk_be_10y": {
-      "value": 3.168,
-      "change_1d": -0.007,
-      "as_of": "2026-12-10"
-    },
-    "eu_be_10y": {
-      "value": 1.232,
-      "change_1d": -0.017,
-      "as_of": "2026-12-10"
-    },
-    "de_be_10y": {
-      "value": 1.8616,
+      "value": 2.1306,
       "change_1d": -0.0062,
       "as_of": "2026-12-10"
     },
+    "uk_be_10y": {
+      "value": 3.164,
+      "change_1d": -0.011,
+      "as_of": "2026-12-10"
+    },
+    "eu_be_10y": {
+      "value": 1.191,
+      "change_1d": -0.058,
+      "as_of": "2026-12-10"
+    },
+    "de_be_10y": {
+      "value": 1.8785,
+      "change_1d": 0.0107,
+      "as_of": "2026-12-10"
+    },
     "fr_be_10y": {
-      "value": 1.918,
-      "change_1d": -0.002,
+      "value": 1.94,
+      "change_1d": 0.02,
       "as_of": "2026-12-10"
     },
     "au_be_10y": {
-      "value": 2.083,
-      "change_1d": -0.006,
+      "value": 2.079,
+      "change_1d": -0.01,
       "as_of": "2026-12-10"
     },
     "jp_be_10y": {
@@ -593,39 +593,39 @@
       "as_of": "2026-12-10"
     },
     "se_be_10y": {
-      "value": 1.903,
-      "change_1d": -0.002,
+      "value": 1.906,
+      "change_1d": 0.001,
       "as_of": "2026-12-10"
     },
     "us_mort_30y": {
-      "value": 7.21,
-      "change_1d": 0.0,
-      "as_of": "2026-12-03"
+      "value": 7.23,
+      "change_1d": 0.02,
+      "as_of": "2026-12-10"
     }
   },
   "central_banks": {
     "fomc": {
       "rate": 4.25,
       "consensus_rate": null,
-      "implied_1y": 4.6505,
+      "implied_1y": 4.625,
       "next_meeting": null
     },
     "ecb": {
       "rate": 2.5,
       "consensus_rate": 2.75,
-      "implied_1y": 2.914,
+      "implied_1y": 2.9043,
       "next_meeting": null
     },
     "boe": {
       "rate": 4.0,
-      "consensus_rate": 4.25,
-      "implied_1y": 4.6872,
+      "consensus_rate": 4.125,
+      "implied_1y": 4.68,
       "next_meeting": null
     },
     "rba": {
       "rate": 4.85,
       "consensus_rate": null,
-      "implied_1y": 4.7785,
+      "implied_1y": 4.774,
       "next_meeting": null
     },
     "boj": {
@@ -637,7 +637,7 @@
     "boc": {
       "rate": 2.75,
       "consensus_rate": null,
-      "implied_1y": 3.048,
+      "implied_1y": 3.006,
       "next_meeting": null
     }
   }
