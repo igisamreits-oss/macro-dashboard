@@ -1,18 +1,18 @@
 {
-  "fetched_at": "2026-12-10T12:48:56.496979+00:00",
+  "fetched_at": "2026-12-10T22:34:40.465760+00:00",
   "indicators": {
     "us_cpi_yoy": {
-      "actual": null,
-      "prior": 3.7,
+      "actual": 3.7,
+      "prior": null,
       "consensus": null,
-      "release_date": "2026-10-01",
+      "release_date": "2026-11-01",
       "source": "fred"
     },
     "us_core_cpi_yoy": {
-      "actual": null,
-      "prior": 2.6,
+      "actual": 2.9,
+      "prior": null,
       "consensus": null,
-      "release_date": "2026-10-01",
+      "release_date": "2026-11-01",
       "source": "fred"
     },
     "us_pce_yoy": {
