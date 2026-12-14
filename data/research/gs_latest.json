@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T15:44:54.945364+00:00",
+  "fetched_at": "2026-12-14T10:33:05.598831+00:00",
   "items": [
     {
       "platform": "GS",
@@ -177,12 +177,12 @@
         }
       ],
       "tags": [
-        "Asset Managers & Capital Mkts",
+        "Regional Banks & Consumer Fin",
+        "P&C, Life Insurance",
         "REITs",
         "Information Services",
-        "Banks",
-        "P&C, Life Insurance",
-        "Regional Banks & Consumer Fin"
+        "Asset Managers & Capital Mkts",
+        "Banks"
       ],
       "publish_time": "2026-12-04"
     },
@@ -235,12 +235,12 @@
         }
       ],
       "tags": [
-        "Asset Managers & Capital Mkts",
-        "REITs",
-        "Equity Research Management",
-        "Banks",
         "P&C, Life Insurance",
-        "Regional Banks & Consumer Fin"
+        "Regional Banks & Consumer Fin",
+        "Equity Research Management",
+        "REITs",
+        "Asset Managers & Capital Mkts",
+        "Banks"
       ],
       "publish_time": "2026-12-02"
     },
