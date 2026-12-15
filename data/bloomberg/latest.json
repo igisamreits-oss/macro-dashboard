@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T22:31:37.428862+00:00",
+  "fetched_at": "2026-12-15T10:31:14.832203+00:00",
   "stats": {
     "total": 80,
     "success": 80,
@@ -145,7 +145,7 @@
       "consensus": 2.6,
       "release_date": "2026-11-30",
       "actual_release_date": "2026-12-14",
-      "next_release_date": "2026-12-14",
+      "next_release_date": "2027-01-18",
       "next_release_time": "22:30"
     },
     "ca_core_trim": {
@@ -154,7 +154,7 @@
       "consensus": 1.9,
       "release_date": "2026-11-30",
       "actual_release_date": "2026-12-14",
-      "next_release_date": "2026-12-14",
+      "next_release_date": "2027-01-18",
       "next_release_time": "22:30"
     },
     "us_unemp": {
@@ -176,11 +176,11 @@
       "next_release_time": "22:30"
     },
     "uk_unemp_ilo": {
-      "actual": 4.6,
-      "prior": 4.7,
-      "consensus": 4.7,
-      "release_date": "2026-09-30",
-      "actual_release_date": "2026-11-17",
+      "actual": 4.7,
+      "prior": 4.6,
+      "consensus": 4.6,
+      "release_date": "2026-10-31",
+      "actual_release_date": "2026-12-15",
       "next_release_date": "2026-12-15",
       "next_release_time": "16:00"
     },
@@ -388,7 +388,7 @@
       "consensus": null,
       "release_date": "2026-12-11",
       "actual_release_date": "2026-12-14",
-      "next_release_date": "2026-12-14",
+      "next_release_date": "2026-12-21",
       "next_release_time": "22:00"
     },
     "uk_gfk": {
@@ -528,74 +528,74 @@
       "as_of": "2026-12-11"
     },
     "uk_pol_sonia": {
-      "value": 3.9863,
-      "change_1d": 0.0006,
-      "as_of": "2026-12-11"
+      "value": 3.9862,
+      "change_1d": -0.0001,
+      "as_of": "2026-12-14"
     },
     "eu_pol_estr": {
-      "value": 2.442,
-      "change_1d": -0.001,
-      "as_of": "2026-12-11"
+      "value": 2.443,
+      "change_1d": 0.001,
+      "as_of": "2026-12-14"
     },
     "kr_pol_cd91": {
       "value": 3.42,
       "change_1d": 0.0,
-      "as_of": "2026-12-14"
+      "as_of": "2026-12-15"
     },
     "sg_pol_sora": {
-      "value": 1.8134,
-      "change_1d": 0.0578,
-      "as_of": "2026-12-11"
+      "value": 1.8419,
+      "change_1d": 0.0285,
+      "as_of": "2026-12-14"
     },
     "hk_pol_hibor3m": {
-      "value": 3.6827,
-      "change_1d": 0.0012,
-      "as_of": "2026-12-14"
+      "value": 3.6971,
+      "change_1d": 0.0145,
+      "as_of": "2026-12-15"
     },
     "se_pol_stib3m": {
-      "value": 2.309,
-      "change_1d": 0.005,
-      "as_of": "2026-12-11"
+      "value": 2.317,
+      "change_1d": 0.008,
+      "as_of": "2026-12-14"
     },
     "us_be_10y": {
-      "value": 2.0831,
-      "change_1d": -0.0202,
-      "as_of": "2026-12-14"
+      "value": 2.0836,
+      "change_1d": 0.0005,
+      "as_of": "2026-12-15"
     },
     "uk_be_10y": {
-      "value": 3.098,
-      "change_1d": -0.023,
-      "as_of": "2026-12-14"
+      "value": 3.099,
+      "change_1d": 0.001,
+      "as_of": "2026-12-15"
     },
     "eu_be_10y": {
-      "value": 1.168,
-      "change_1d": -0.027,
-      "as_of": "2026-12-14"
+      "value": 1.184,
+      "change_1d": 0.016,
+      "as_of": "2026-12-15"
     },
     "de_be_10y": {
-      "value": 1.8462,
-      "change_1d": 0.0029,
-      "as_of": "2026-12-14"
+      "value": 1.8391,
+      "change_1d": -0.0071,
+      "as_of": "2026-12-15"
     },
     "fr_be_10y": {
-      "value": 1.909,
-      "change_1d": -0.007,
-      "as_of": "2026-12-14"
+      "value": 1.895,
+      "change_1d": -0.014,
+      "as_of": "2026-12-15"
     },
     "au_be_10y": {
-      "value": 2.031,
-      "change_1d": -0.032,
-      "as_of": "2026-12-14"
+      "value": 2.114,
+      "change_1d": 0.085,
+      "as_of": "2026-12-15"
     },
     "jp_be_10y": {
-      "value": 1.746,
-      "change_1d": 0.015,
-      "as_of": "2026-12-14"
+      "value": 1.747,
+      "change_1d": 0.001,
+      "as_of": "2026-12-15"
     },
     "se_be_10y": {
-      "value": 1.903,
-      "change_1d": -0.002,
-      "as_of": "2026-12-14"
+      "value": 1.902,
+      "change_1d": -0.001,
+      "as_of": "2026-12-15"
     },
     "us_mort_30y": {
       "value": 7.23,
@@ -607,37 +607,37 @@
     "fomc": {
       "rate": 4.25,
       "consensus_rate": null,
-      "implied_1y": 4.6158,
+      "implied_1y": 4.612,
       "next_meeting": null
     },
     "ecb": {
       "rate": 2.5,
       "consensus_rate": 2.75,
-      "implied_1y": 2.878,
+      "implied_1y": 2.8734,
       "next_meeting": null
     },
     "boe": {
       "rate": 4.0,
       "consensus_rate": 4.25,
-      "implied_1y": 4.585,
+      "implied_1y": 4.574,
       "next_meeting": null
     },
     "rba": {
       "rate": 4.85,
       "consensus_rate": null,
-      "implied_1y": 4.718,
+      "implied_1y": 4.7227,
       "next_meeting": null
     },
     "boj": {
       "rate": 1.25,
       "consensus_rate": null,
-      "implied_1y": 1.6775,
+      "implied_1y": 1.7025,
       "next_meeting": null
     },
     "boc": {
       "rate": 2.75,
       "consensus_rate": null,
-      "implied_1y": 2.975,
+      "implied_1y": 2.966,
       "next_meeting": null
     }
   }
