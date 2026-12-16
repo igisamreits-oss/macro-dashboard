@@ -1,16 +1,9 @@
 {
-  "fetched_at": "2026-12-16T10:55:43.011202+00:00",
-  "window_start": "2026-12-09",
-  "window_end": "2027-01-13",
+  "fetched_at": "2026-12-16T22:31:21.004728+00:00",
+  "window_start": "2026-12-10",
+  "window_end": "2027-01-14",
   "source": "schedule.yml",
   "events": [
-    {
-      "date": "2026-12-09",
-      "country": "CA",
-      "indicator_id": "boc",
-      "time_kst": "23:45",
-      "note": "EST"
-    },
     {
       "date": "2026-12-10",
       "country": "US",
