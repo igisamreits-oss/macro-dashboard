@@ -1,16 +1,9 @@
 {
-  "fetched_at": "2026-12-15T22:34:47.877101+00:00",
-  "window_start": "2026-12-08",
-  "window_end": "2027-01-12",
+  "fetched_at": "2026-12-16T10:31:14.150514+00:00",
+  "window_start": "2026-12-09",
+  "window_end": "2027-01-13",
   "source": "schedule.yml",
   "events": [
-    {
-      "date": "2026-12-08",
-      "country": "AU",
-      "indicator_id": "rba",
-      "time_kst": "12:30",
-      "note": ""
-    },
     {
       "date": "2026-12-09",
       "country": "CA",
