@@ -1,9 +1,16 @@
 {
-  "fetched_at": "2026-12-17T22:31:18.690119+00:00",
-  "window_start": "2026-12-11",
-  "window_end": "2027-01-15",
+  "fetched_at": "2026-12-17T22:34:12.923800+00:00",
+  "window_start": "2026-12-10",
+  "window_end": "2027-01-14",
   "source": "schedule.yml",
   "events": [
+    {
+      "date": "2026-12-10",
+      "country": "US",
+      "indicator_id": "fomc",
+      "time_kst": "04:00",
+      "note": "SEP (EST)"
+    },
     {
       "date": "2026-12-17",
       "country": "UK",
