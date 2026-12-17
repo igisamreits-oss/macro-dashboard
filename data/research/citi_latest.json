@@ -1,6 +1,135 @@
 {
-  "fetched_at": "2026-12-17T10:32:06.445880+00:00",
+  "fetched_at": "2026-12-17T22:32:07.959227+00:00",
   "items": [
+    {
+      "platform": "Citi",
+      "doc_id": "30486783",
+      "title": "ECB: Strong Assumptions, Low Conviction",
+      "summary": "The ECB raised rates 25 basis points; our focus is the wedge between very hawkish staff projections and relatively more dovish communications, which we analyze herein. Our base case is still for a March hike, but we see that as now less likely, despite the ECB's inflation projections.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg2Nzgz",
+      "tags": [
+        "European Economics",
+        "Economic Analysis",
+        "Economic Forecast",
+        "Central Banks",
+        "Monetary Policy",
+        "Inflation"
+      ],
+      "publish_time": "2026-12-17 11:07",
+      "thumbnail": "https://ir.citi.com/asecZsqCHnS52HaauRCFer94kGdCdiu8FgAsFNjjRMfyJlEEr12mOEkmDSR-FQhnuQAhqVe1fnS9Tfp2NdmVAA%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30486805",
+      "title": "Expect at Least One UK Hike in 2027",
+      "summary": "The Bank of England held rates steady in a finely balanced decision. We now see our one precautionary hike in February, with another in the second quarter, but our conviction isn't high: That second hike will depend on the data and policymakers' assumptions. We offer more analysis herein.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg2ODA1",
+      "tags": [
+        "UK Economics",
+        "Central Banks",
+        "Monetary Policy",
+        "Inflation",
+        "Economic Analysis",
+        "Economic Forecast"
+      ],
+      "publish_time": "2026-12-17 12:51",
+      "thumbnail": "https://ir.citi.com/xLH6GSaItfeIqIyZ1JCg_VSuMjS01j7QvhMDa3XZ43d6P_ycn5PWVSn6cXGVgqNyLfr1vsPLCg5oCLaRiK1BYg%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30486626",
+      "title": "Digital Asset Take: 2027 Outlook",
+      "summary": "A quantum/AI-driven encryption threat now dominates the 2027 outlook for digital assets given warnings about the need to upgrade widely used cryptographic methods underpinning BTC and ETH. We set base-case forecasts of $72,597 for BTC and $2,453 for ETH, with further analysis in this note.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg2NjI2",
+      "tags": [
+        "Asset Allocation",
+        "DeFi",
+        "Decentralized Finance",
+        "Annual Outlook",
+        "Digital Asset Take",
+        "Artificial Intelligence (AI)"
+      ],
+      "publish_time": "2026-12-17 12:43",
+      "thumbnail": "https://ir.citi.com/tXkd6YvPtolLJ5B5GRPWkX_tiINHX33LAMnK2B81vKoTnMOdyysLldRuNvAhGirJODEWiPVsKJ6NOvYPL8YVcA%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30486597",
+      "title": "Correlation Corner: Which AI Bust Hedges Still Look Cheap?",
+      "summary": "Last month we wrote that hybrid implied correlations were stuck between pricing an AI bust and the ongoing oil supply shock, leaving attractive dislocations for hedges against AI bubble risks. Since then, implied correlations have moved more in the bust direction. So what looks attractive?",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg2NTk3",
+      "tags": [
+        "Macro Strategy",
+        "Correlation Corner",
+        "Artificial Intelligence (AI)"
+      ],
+      "publish_time": "2026-12-16 16:18",
+      "thumbnail": "https://ir.citi.com/CFIJ5qdypAj63sjjirP3Jdjl9djvQ_AMsvspirpj7JbHm26ry-zXFK3hTErB6s5b0rXRL8vq2GG6MTMYPmMYlA%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30486497",
+      "title": "U.S. Oil & Gas Exploration and Production: 2027 Outlook",
+      "summary": "Looking to 2027, we see the likely normalization of crude prices as a headwind to E&P performance, and so downgrade DVN, FANG, MTDR, NOG and VNOM to Neutral, expecting range-bound performance at least in early 2027 until crude risk/reward improves. PR, AR and OVV are our top picks.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg2NDk3",
+      "tags": [
+        "Oil & Gas Exploration and Production",
+        "Oil & Gas Storage and Transportation",
+        "Rating Change",
+        "Target Price Change",
+        "Annual Outlook"
+      ],
+      "publish_time": "2026-12-17 05:00",
+      "thumbnail": "https://ir.citi.com/K2HpiLdcCghYDYTacDkKVKE-fqU-0dpH8dugi-ilLUMKO_9loSzoAXxlyL0RY6Jt1WxGoLRIMKolXovX4Zqokw%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30486624",
+      "title": "U.S. Retailing — Broadlines and Hardlines: 2027 Outlook",
+      "summary": "Turning the page to 2027, we outline several themes for 2027. Our most actionable call is to upgrade DG to Buy with a $165 target price; we also downgrade WOOF to Sell on structural share loss concerns. Our top picks are ORLY, HD, WMT, DG and OLLI.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg2NjI0",
+      "tags": [
+        "Supermarkets",
+        "Retailing - Broadlines",
+        "Retailing - Hardlines",
+        "Target Price Change",
+        "Rating Change",
+        "Annual Outlook",
+        "Consumer Spending"
+      ],
+      "publish_time": "2026-12-17 03:00",
+      "thumbnail": "https://ir.citi.com/UMlriW-C14GXYCP1p857JAqBeIa7lUSU-Ht-eXS4Y86nWXu7io3q9Ez0CBo2kBsZrHebu5tkoIBvt40CZjhcHg%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30486601",
+      "title": "U.S. Restaurants: 2027 Outlook",
+      "summary": "We continue to anticipate an elevated level of volatility for U.S. restaurant names in ’27, but the operating environment may prove less noisy than the last two-plus years, for reasons we explore in this note. We review our top picks within restaurants and food distributors.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg2NjAx",
+      "tags": [
+        "Consumer Spending",
+        "Restaurants",
+        "Annual Outlook"
+      ],
+      "publish_time": "2026-12-17 01:00",
+      "thumbnail": "https://ir.citi.com/0sBR5X2me8X47535w_tTVPDQE0VZsHho8A52PiIL_DYrHDBjCPpxfdacmesRc2t8Z5nUqvrsVClmZ4or6s_TMQ%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30486382",
+      "title": "Singapore Banks: 2027 Outlook",
+      "summary": "Singapore banks have enjoyed a three-year re-rating with P/E expansion, but heading into 2027 we remain bearish on earnings risks from wealth normalization, the possibility that asset quality weighs on market sentiment, and the unwinding of cyclical tailwinds. We downgrade DBS to Neutral.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg2Mzgy",
+      "tags": [
+        "Diversified Banks",
+        "Banks",
+        "Rating Change",
+        "Target Price Change",
+        "Annual Outlook"
+      ],
+      "publish_time": "2026-12-16 05:38",
+      "thumbnail": "https://ir.citi.com/y7oGosHdLewuGVkjgbmgmhyHTAVcJFuZO4tXg2BqLEEVfbUU-enevffdwyi2gYiS04Iq94g4CySN9YRDgySndg%3D%3D"
+    },
     {
       "platform": "Citi",
       "doc_id": "30486356",
@@ -576,228 +705,6 @@
       ],
       "publish_time": "2026-12-10 16:48",
       "thumbnail": "https://ir.citi.com/CG33Z9ZH2_ispZlHc-7uUBN6bYkExHti_SbfLFenwk2Ch7cmS7k8K4XxcgqeR_jd_m7xQRMfCmP2tbHuU04IcQ%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30485445",
-      "title": "European Rates Weekly: One Hike or Two?",
-      "summary": "We preview the upcoming ECB/Bank of England rates decisions. We expect the ECB to leave its options open beyond the telegraphed hike, while a UK hike is likely, but the fall in energy prices creates jeopardy. We also present our year-end review for global SSA and covered bond markets.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg1NDQ1",
-      "tags": [
-        "Monetary Policy",
-        "Macro Strategy",
-        "Flagship",
-        "European Rates Weekly"
-      ],
-      "publish_time": "2026-12-10 16:24",
-      "thumbnail": "https://ir.citi.com/3YGgHdS98vO9okZNwATyWi_yzEWRoHgZHcujEnkEVgRDuAn9bwgRcTXMyCoerMsG3vyKIQvKIFLOndZdB_UkIw%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30485220",
-      "title": "U.S. Semiconductors & Semiconductor Equipment: 2027 Outlook",
-      "summary": "Entering 2027, we see the semiconductor cycle in mid- to late innings and expect SOX volatility amid heightened scrutiny of advanced-chip exports to Southeast Asia, China diversion risks, and tighter restrictions on semi equipment. As discussed herein, we favor defensive positioning.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg1MjIw",
-      "tags": [
-        "Semiconductors",
-        "Semiconductor Equipment",
-        "Target Price Change",
-        "Annual Outlook"
-      ],
-      "publish_time": "2026-12-10 05:52",
-      "thumbnail": "https://ir.citi.com/3poXri5Mjr7vSgjt0q6E4ShLQKSxsSMMOmTVj5xpuiEh4oOnqNoc7zTRgIIHlqImBLhSZRamHdJ77l0anCPMQg%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30485119",
-      "title": "North America Midstream & Energy Infrastructure: 2027 Outlook",
-      "summary": "The midstream outlook generally remains constructive into 2027 despite increased macro uncertainty. We prefer natural-gas-exposed names and C-Corps and don’t believe the market is ready to pivot to defensive MLPs yet. We offer further analysis in this note.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg1MTE5",
-      "tags": [
-        "Oil & Gas Storage and Transportation",
-        "Oil & Gas",
-        "Infrastructure Investment",
-        "Annual Outlook"
-      ],
-      "publish_time": "2026-12-10 00:00",
-      "thumbnail": "https://ir.citi.com/BdjGLhyM-ukutY7usRqsWQlqmmiXrBtALNR68-QQQiStyzcjJy3QifxLrRL64ArRQW2DlCTw0DfkhCuaLx1dsA%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30485411",
-      "title": "China Economics: CEWC Takeaways",
-      "summary": "China's Central Economic Work Conference focused on domestic demand and the labor market, but the scale of the initial policy package for 2027 could disappoint. Fiscal messaging felt restrained, and as discussed herein, we see initial stimulus falling short of our \"2+2+2\" expectations.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg1NDEx",
-      "tags": [
-        "China Economics",
-        "Public Policy",
-        "Labor Market",
-        "Economic Analysis",
-        "Economic Forecast",
-        "Economid Growth"
-      ],
-      "publish_time": "2026-12-10 12:51",
-      "thumbnail": "https://ir.citi.com/jljyU_KVAqWZIQsQP2wbCg-CM6Sb79iPhGti9ZQ9QTfq2TTkiPgtMgMWJp-R12cmZ7a_S1Ov3MEGz1Xh_OD5_w%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30485226",
-      "title": "NVIDIA's Delayed 10-Q Flags Potential Export Fines",
-      "summary": "NVIDIA filed its F3Q27 10-Q within the five-day extension period. The disclosures widen the overhang: Controls remain ineffective, various agencies have launched investigations, and a Taiwan export review carries a potentially material penalty that NVIDIA hasn't sized yet.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg1MjI2",
-      "tags": [
-        "Semiconductors"
-      ],
-      "publish_time": "2026-12-09 21:49",
-      "thumbnail": "https://ir.citi.com/XTpvq7fBLCTn_StyX4EDOkxNWJd3IS_5x6PPj-MYyaThnRQVWZdCh31BNNkuNeUn5H6OTsgFy-RQCXoOZgagvQ%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30485251",
-      "title": "Broadcom Now Tops Our Compute Semis Picks for 2027",
-      "summary": "Broadcom raised its F27 AI semiconductor outlook and reiterated that F28 momentum remains in line with prior commentary. We move AVGO to the top of our compute semis picks for 2027 given low China/neo-cloud exposure risk, and expect Google sales concentration to trough as AI labs ramp.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg1MjUx",
-      "tags": [
-        "Semiconductors",
-        "Artificial Intelligence (AI)"
-      ],
-      "publish_time": "2026-12-10 02:06",
-      "thumbnail": "https://ir.citi.com/YLTIh7ap_k19S6gm2XYm3UouF8DtnU9jCydya1uEwG4VkL9spjQ6XWlqvjLtJDEhx-Yp4YDM_tU7cu_hH8x1GQ%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30485260",
-      "title": "Growth Concerns Deepen at Adobe",
-      "summary": "Adobe's growth concerns, which have been masked by various impacts in recent years, finally surfaced in fourth-quarter results. As discussed herein, we see AI/competitive pressure as the principal concern. We reiterate our Sell rating and lower our top-line estimates and target price.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg1MjYw",
-      "tags": [
-        "Application Software",
-        "Results Read-Across and Call Backs",
-        "Estimate Change",
-        "Target Price Change",
-        "Artificial Intelligence (AI)"
-      ],
-      "publish_time": "2026-12-10 01:56",
-      "thumbnail": "https://ir.citi.com/zVse-qMBTKK3nXHc-nSO2cV32lbBjPin2eYXbLBice7GQEbvVKJpcUxvUUdNrgEwTYTWOlO2Z2aFWFKdlDSV8A%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30485392",
-      "title": "Details of November CPI Look Favorable for Slowing Inflation",
-      "summary": "Core CPI rose 0.245% month over month in November, stronger than our forecast — but the details don't leave us more concerned about a pickup in inflation. The next three months or so should see further concerns about sticky inflation, but we expect to see a clear softening by mid-2027.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg1Mzky",
-      "tags": [
-        "U.S. Economics",
-        "Economic Analysis",
-        "Economic Forecast",
-        "Inflation",
-        "Central Banks",
-        "Monetary Policy"
-      ],
-      "publish_time": "2026-12-10 10:20",
-      "thumbnail": "https://ir.citi.com/o9k6NyYtraNiLbdXDXWYUQj2NO33gRRJfMhiXIigVRZmr4W1AG0-RbdwML9dEdDI_9DJ-2cq7ds4NRyuUPEQ1Q%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30485347",
-      "title": "U.S. Economics: Labor Market Update",
-      "summary": "Payroll employment unexpectedly fell by 6,000 jobs in November, but with the unemployment rate also declining to 4.0% — a combination that points to a labor force that's shrinking or growing only slowly. As discussed herein, we don't see the labor market becoming an inflation upside risk.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg1MzQ3",
-      "tags": [
-        "U.S. Economics",
-        "Inflation",
-        "Economic Analysis",
-        "Economic Forecast",
-        "Labor Market"
-      ],
-      "publish_time": "2026-12-10 08:04",
-      "thumbnail": "https://ir.citi.com/i_Yq5IgvcqV5qpHpMIC63gfgoGiqgq2plCWv2T5x1xNoUeOwKYD3CkXG-ezJ-CW2Bceg9b0gQNjcWJ4KuzenMA%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30485272",
-      "title": "Japan Economics: 2027 Outlook",
-      "summary": "We expect decelerating inflation and resilient real wage growth to drive a rebound in Japanese consumption in 2027, forecasting above-trend growth of 1.1%. The biggest downside risk is a slowdown in AI-related investment. We also consider the monetary-policy outlook in this note.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg1Mjcy",
-      "tags": [
-        "Annual Outlook",
-        "Japan Economics",
-        "Economic Analysis",
-        "Economic Forecast",
-        "Economic Growth",
-        "Inflation",
-        "Artificial Intelligence (AI)",
-        "Central Banks",
-        "Monetary Policy"
-      ],
-      "publish_time": "2026-12-10 03:27",
-      "thumbnail": "https://ir.citi.com/2iuV-mLSEMrCFeT_HNu38rJqQGiztM0w5DzDTsOG1djTElq6YYMC8eM6umw9MlHDzuv0kuS4fdytbZTregZmgA%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30484111",
-      "title": "Japan Equity Strategy Market Explorer: 2027 Outlook",
-      "summary": "We set our one-year targets for TOPIX at 4,800 and for the Nikkei 225 at 82,000. We project a market rebound into early 2027, range-bound trading through the summer, and an accelerating uptrend into year's end, with Japanese equities reaching new highs as valuations re-rate.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0MTEx",
-      "tags": [
-        "Macro Strategy",
-        "Annual Outlook",
-        "Deep Dive",
-        "Japan Equity Strategy Macro Explorer"
-      ],
-      "publish_time": "2026-12-10 01:35",
-      "thumbnail": "https://ir.citi.com/0tskkC44xdOIRUi86pSI4aS7hfga_FfvXQ5L8iZMWWJzQBqYswpDKyLoJ8SydlrkJI-CzcSshJv1HcSR23G-Bw%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30485282",
-      "title": "Japan Rates Weekly: 2027 Outlook",
-      "summary": "Selling pressure on JGBs could rise at the start of 2027 as expectations build for rising interest rates. There are also likely to be flows related to the fixing of unrealized losses ahead of fiscal year-end. We offer further analysis and suggested strategies for investors in this note.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg1Mjgy",
-      "tags": [
-        "Annual Outlook",
-        "Japan Rates Weekly",
-        "Flagship",
-        "Macro Strategy",
-        "Monetary Policy"
-      ],
-      "publish_time": "2026-12-10 04:26",
-      "thumbnail": "https://ir.citi.com/AZ0-53pN7IJq1PNQ9A-Z0TCX99LYN55ZNvrbaccL1Fho2VmzIzKlrL-oNHtxXw83aM7WyPyrdGGcJh3O1DB9Mw%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30484937",
-      "title": "U.S. Economics: 2027 Outlook",
-      "summary": "Resilient growth, a stable labor market, and sticky core inflation saw the Fed shift from considering cuts at the start of 2026 to raising rates instead, but we don't see the domestic economy as broadly overheating. For 2027 we expect a January hike, followed by 50 basis points of cuts.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0OTM3",
-      "tags": [
-        "U.S. Economics",
-        "Economic Analysis",
-        "Economic Forecast",
-        "Central Banks",
-        "Monetary Policy",
-        "Labor Market",
-        "Artificial Intelligence (AI)",
-        "Annual Outlook"
-      ],
-      "publish_time": "2026-12-09 08:00",
-      "thumbnail": "https://ir.citi.com/M7PBwe-fX3eS8rN4mgwaQ2VRnmp4JoafCUmmp5Zii5xevegRmIRvVkzB3ewzCtUky0IufDaa_jcb1SAFdr4whw%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30484963",
-      "title": "The Speculative Grade Beat: 2027 Outlook",
-      "summary": "Valuations have cheapened in 2026 as headwinds gather; we anticipate another transitional year for high yield and loans with wider spreads and below-yield returns. Issuance will slow, despite significant refinancing needs, and default rates will climb. We offer further analysis herein.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg0OTYz",
-      "tags": [
-        "Annual Outlook",
-        "Credit Analysis",
-        "Flagship",
-        "The Speculative Grade Beat",
-        "Artificial Intelligence (AI)"
-      ],
-      "publish_time": "2026-12-09 06:00",
-      "thumbnail": "https://ir.citi.com/VPs14-bc7q7NlFK8vPk0IlC8xrYBbCdoPJgqAQ9zaBEOdIDSIK6_rUxpa5jfFaFM68kGd3UVemq7grQ7IkE9ZQ%3D%3D"
     }
   ]
 }
