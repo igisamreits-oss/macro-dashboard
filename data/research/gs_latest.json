@@ -1,6 +1,29 @@
 {
-  "fetched_at": "2026-12-17T22:33:07.363691+00:00",
+  "fetched_at": "2026-12-18T10:33:08.414780+00:00",
   "items": [
+    {
+      "platform": "GS",
+      "doc_id": "641f33f1-8a85-4035-82e8-29567df663c3",
+      "title": "Sekisui House Reit Inc. (3309.T): In line: Rising domestic rental cap rates and lower dividends from US assets are negative, Sell",
+      "summary": "After the close on 12/15, the company announced FP10/26 results. FP10/26 DPU was ¥1,935, a slight miss vs. our prior estimate (¥1,950) but broadly in line. DPU guidance for FP4/27 and FP10/27 is ¥2,015 and ¥1,824, respectively.",
+      "link": "https://marquee.gs.com/content/research/en/reports/2026/12/18/641f33f1-8a85-4035-82e8-29567df663c3.html",
+      "authors": [
+        {
+          "name": "Sachiko Okada",
+          "department": "Real Estate",
+          "division": "Research"
+        },
+        {
+          "name": "Misato Okamoto",
+          "department": "Real Estate",
+          "division": "Research"
+        }
+      ],
+      "tags": [
+        "Real Estate"
+      ],
+      "publish_time": "2026-12-18"
+    },
     {
       "platform": "GS",
       "doc_id": "ed068867-647e-440c-aba4-8266ff315461",
@@ -243,12 +266,12 @@
         }
       ],
       "tags": [
+        "Information Services",
         "REITs",
+        "Banks",
         "Regional Banks & Consumer Fin",
         "P&C, Life Insurance",
-        "Asset Managers & Capital Mkts",
-        "Information Services",
-        "Banks"
+        "Asset Managers & Capital Mkts"
       ],
       "publish_time": "2026-12-04"
     },
@@ -302,11 +325,11 @@
       ],
       "tags": [
         "REITs",
+        "Equity Research Management",
+        "Banks",
         "Regional Banks & Consumer Fin",
         "P&C, Life Insurance",
-        "Asset Managers & Capital Mkts",
-        "Banks",
-        "Equity Research Management"
+        "Asset Managers & Capital Mkts"
       ],
       "publish_time": "2026-12-02"
     },
@@ -1249,39 +1272,6 @@
         },
         {
           "name": "Shailee LNU",
-          "department": "REITs",
-          "division": "Research"
-        }
-      ],
-      "tags": [
-        "REITs"
-      ],
-      "publish_time": "2026-11-13"
-    },
-    {
-      "platform": "GS",
-      "doc_id": "8bbe1eb8-81cc-4aec-8199-83bf67b77db0",
-      "title": "Lineage Inc. (LINE): 3Q26 Update: Persistently lower trade volume and higher carrier costs creating '26 headwinds",
-      "summary": "We update our model following 3Q26 results, review highlights from the earnings call and our meeting with management, and highlight takeaways from a property tour in Chicago. See below for details, and here for our First...",
-      "link": "https://marquee.gs.com/content/research/en/reports/2026/11/13/8bbe1eb8-81cc-4aec-8199-83bf67b77db0.html",
-      "authors": [
-        {
-          "name": "Caitlin Burrows",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Jeremy Kuhl",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Shailee LNU",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Harrison Slater",
           "department": "REITs",
           "division": "Research"
         }
