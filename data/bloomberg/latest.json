@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T10:31:14.824115+00:00",
+  "fetched_at": "2026-12-21T22:31:30.187591+00:00",
   "stats": {
     "total": 80,
     "success": 80,
@@ -109,7 +109,7 @@
       "actual": 2.2,
       "prior": null,
       "consensus": null,
-      "release_date": "2026-12-21",
+      "release_date": "2026-12-22",
       "source": "bdp"
     },
     "jp_cpi_yoy": {
@@ -383,11 +383,11 @@
       "next_release_time": "00:00"
     },
     "ca_nanos": {
-      "actual": 51.5047,
-      "prior": 51.0461,
+      "actual": 51.9188,
+      "prior": 51.5047,
       "consensus": null,
-      "release_date": "2026-12-11",
-      "actual_release_date": "2026-12-14",
+      "release_date": "2026-12-18",
+      "actual_release_date": "2026-12-21",
       "next_release_date": "2026-12-21",
       "next_release_time": "22:00"
     },
@@ -413,7 +413,7 @@
       "actual": 42.7,
       "prior": null,
       "consensus": null,
-      "release_date": "2026-12-21",
+      "release_date": "2026-12-22",
       "source": "bdp"
     },
     "se_consumer_conf": {
@@ -518,14 +518,14 @@
   },
   "snapshots": {
     "us_pol_sofr": {
-      "value": 4.17,
-      "change_1d": -0.01,
-      "as_of": "2026-12-17"
+      "value": 4.18,
+      "change_1d": 0.01,
+      "as_of": "2026-12-18"
     },
     "ca_pol_corra": {
       "value": 2.75,
       "change_1d": 0.0,
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     "uk_pol_sonia": {
       "value": 3.9863,
@@ -558,33 +558,33 @@
       "as_of": "2026-12-18"
     },
     "us_be_10y": {
-      "value": 2.1389,
-      "change_1d": -0.0006,
+      "value": 2.1478,
+      "change_1d": 0.0083,
       "as_of": "2026-12-21"
     },
     "uk_be_10y": {
-      "value": 3.187,
-      "change_1d": -0.011,
+      "value": 3.213,
+      "change_1d": 0.015,
       "as_of": "2026-12-21"
     },
     "eu_be_10y": {
-      "value": 1.208,
-      "change_1d": 0.024,
+      "value": 1.205,
+      "change_1d": 0.021,
       "as_of": "2026-12-21"
     },
     "de_be_10y": {
-      "value": 1.8742,
-      "change_1d": 0.0105,
+      "value": 1.8745,
+      "change_1d": 0.0108,
       "as_of": "2026-12-21"
     },
     "fr_be_10y": {
-      "value": 1.972,
-      "change_1d": -0.002,
+      "value": 1.984,
+      "change_1d": 0.01,
       "as_of": "2026-12-21"
     },
     "au_be_10y": {
-      "value": 2.169,
-      "change_1d": 0.007,
+      "value": 2.166,
+      "change_1d": 0.004,
       "as_of": "2026-12-21"
     },
     "jp_be_10y": {
@@ -593,8 +593,8 @@
       "as_of": "2026-12-21"
     },
     "se_be_10y": {
-      "value": 1.895,
-      "change_1d": 0.001,
+      "value": 1.89,
+      "change_1d": -0.004,
       "as_of": "2026-12-21"
     },
     "us_mort_30y": {
@@ -607,25 +607,25 @@
     "fomc": {
       "rate": 4.25,
       "consensus_rate": 4.5,
-      "implied_1y": 4.6738,
+      "implied_1y": 4.6963,
       "next_meeting": null
     },
     "ecb": {
       "rate": 2.75,
       "consensus_rate": null,
-      "implied_1y": 2.9182,
+      "implied_1y": 2.9121,
       "next_meeting": null
     },
     "boe": {
       "rate": 4.0,
       "consensus_rate": null,
-      "implied_1y": 4.4782,
+      "implied_1y": 4.4742,
       "next_meeting": null
     },
     "rba": {
       "rate": 4.85,
       "consensus_rate": null,
-      "implied_1y": 4.7548,
+      "implied_1y": 4.754,
       "next_meeting": null
     },
     "boj": {
@@ -637,7 +637,7 @@
     "boc": {
       "rate": 2.75,
       "consensus_rate": 2.75,
-      "implied_1y": 3.048,
+      "implied_1y": 3.0655,
       "next_meeting": null
     }
   }
