@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T22:33:19.466590+00:00",
+  "fetched_at": "2026-12-22T10:33:10.408864+00:00",
   "items": [
     {
       "platform": "GS",
@@ -23,6 +23,16 @@
         "Real Estate"
       ],
       "publish_time": "2026-12-18"
+    },
+    {
+      "platform": "GS",
+      "doc_id": null,
+      "title": "",
+      "summary": "",
+      "link": null,
+      "authors": [],
+      "tags": [],
+      "publish_time": null
     },
     {
       "platform": "GS",
@@ -276,12 +286,12 @@
         }
       ],
       "tags": [
-        "P&C, Life Insurance",
-        "Banks",
-        "Information Services",
         "Regional Banks & Consumer Fin",
-        "Asset Managers & Capital Mkts",
-        "REITs"
+        "Banks",
+        "REITs",
+        "Information Services",
+        "P&C, Life Insurance",
+        "Asset Managers & Capital Mkts"
       ],
       "publish_time": "2026-12-04"
     },
@@ -334,12 +344,12 @@
         }
       ],
       "tags": [
-        "P&C, Life Insurance",
-        "Banks",
-        "Equity Research Management",
         "Regional Banks & Consumer Fin",
-        "Asset Managers & Capital Mkts",
-        "REITs"
+        "Equity Research Management",
+        "Banks",
+        "REITs",
+        "P&C, Life Insurance",
+        "Asset Managers & Capital Mkts"
       ],
       "publish_time": "2026-12-02"
     },
@@ -1224,39 +1234,6 @@
         "REITs"
       ],
       "publish_time": "2026-11-14"
-    },
-    {
-      "platform": "GS",
-      "doc_id": "f62be414-3643-4040-9f18-0773d93e1c44",
-      "title": "Vornado Realty Trust (VNO): 3Q26 Update: Robust leasing spreads on solid volume, but not flowing through to FFO",
-      "summary": "Following 3Q26 earnings, we provide earnings call takeaways, update our model and price target, and show valuation trends. See inside for details.",
-      "link": "https://marquee.gs.com/content/research/en/reports/2026/11/13/f62be414-3643-4040-9f18-0773d93e1c44.html",
-      "authors": [
-        {
-          "name": "Caitlin Burrows",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Jeremy Kuhl",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Harrison Slater",
-          "department": "REITs",
-          "division": "Research"
-        },
-        {
-          "name": "Shailee LNU",
-          "department": "REITs",
-          "division": "Research"
-        }
-      ],
-      "tags": [
-        "REITs"
-      ],
-      "publish_time": "2026-11-13"
     }
   ]
 }
