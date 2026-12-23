@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T10:32:07.710987+00:00",
+  "fetched_at": "2026-12-23T22:32:21.209816+00:00",
   "items": [
     {
       "platform": "Citi",
@@ -17,6 +17,39 @@
       ],
       "publish_time": "2026-12-21 16:59",
       "thumbnail": "https://ir.citi.com/lhQ3bH7H7vZIWNhh8g_GBsZzyBKghcNejyxIviHkWey7dIQpwI46IdhsrLl5lakRJ1VSBv0g5do2Gx__nG41_Q%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30487561",
+      "title": "Drivers of 2026's Sticky Core PCE Should Ease in 2027",
+      "summary": "Core PCE rose 0.246% month over month, a modest softening, but the year-over-year 3.41% mark remains elevated, keeping a January Fed hike very likely. Still, we expect the biggest drivers of sticky core PCE to contribute less to core inflation in 2027 than we've seen in 2026.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg3NTYx",
+      "tags": [
+        "U.S. Economics",
+        "Economic Analysis",
+        "Economic Forecast",
+        "Inflation",
+        "Economic Growth",
+        "Central Banks",
+        "Monetary Policy"
+      ],
+      "publish_time": "2026-12-23 09:46",
+      "thumbnail": "https://ir.citi.com/idh6gj3XQuDXqxbx0JB7EkrqfMVvKRjNbtsDRZovZxZZt5glI64YRfIra6nNangDc_u0gct273jO6DIwMnFIhA%3D%3D"
+    },
+    {
+      "platform": "Citi",
+      "doc_id": "30487351",
+      "title": "China Healthcare: 2027 Outlook",
+      "summary": "Following a slower second half, we see opportunities in China healthcare heading into 2027. We expect investor interest to broaden from AI drug discovery toward leading CDMOs and innovative pharma/biotech companies with strong earnings visibility. We offer further analysis in this note.",
+      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg3MzUx",
+      "tags": [
+        "China Healthcare",
+        "Annual Outlook",
+        "Pharmaceuticals",
+        "Healthcare"
+      ],
+      "publish_time": "2026-12-23 03:08",
+      "thumbnail": "https://ir.citi.com/Hf9lViximJWk4l8NLoi3sTVMCTjqnBhs9jAcu0YuSWY4LzUEGVuVRaBGkvpr9cbW9jNc93U5vX74RM-yzs1cmw%3D%3D"
     },
     {
       "platform": "Citi",
@@ -419,23 +452,6 @@
     },
     {
       "platform": "Citi",
-      "doc_id": "30486356",
-      "title": "Metal Matters: Is Gold an Ideal Hedge Against Crypto Downturns?",
-      "summary": "Gold and cryptocurrency prices tend to move together, and are competing alternatives to fiat assets. Historical episodes show generally positive gold performance during most periods of idiosyncratic crypto-market downturns, but the correlation is weak. We offer more thoughts in this note.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg2MzU2",
-      "tags": [
-        "Metal Matters",
-        "Commodities Strategy",
-        "Decentralized Finance",
-        "DeFi",
-        "Relative Value",
-        "Artificial Intelligence (AI)"
-      ],
-      "publish_time": "2026-12-16 09:16",
-      "thumbnail": "https://ir.citi.com/XYJY1FC8fNT0bKDJwMW5yix_n0FQe-ge844YFoQju7l0K5Tu66UTlrpcpDXo0x6O6cyLMknX7O9Sq-CP20ZfRQ%3D%3D"
-    },
-    {
-      "platform": "Citi",
       "doc_id": "30486488",
       "title": "Global Commodities: Presenting Our CMAX Suite",
       "summary": "We present the Citi Commodity Momentum Alpha indeX (CMAX) suite: five commodity quantitative investment strategies, built on one signal engine. CMAX strategies aim to harvest commodity price momentum risk premium and alpha, and provide exposure/a hedge to large commodity price trends.",
@@ -445,83 +461,6 @@
       ],
       "publish_time": "2026-12-16 09:40",
       "thumbnail": "https://ir.citi.com/vkax_GgldSsTVDdhFFnF98xTM9Vgj1z9LJFU_PzsuDfAZelKs5P958yV_NFHSKrfJjVBctE5rJ3iSGu9id_A9Q%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30485957",
-      "title": "U.S. Beverages and Household & Personal Care: 2027 Outlook",
-      "summary": "Consumer Staples' strong fourth quarter has spurred questions about whether this performance can continue in 2027. We offer our thoughts from a fundamental outlook and a valuation standpoint. Our top Buy-rated picks for 2027 are PG, CELH, MNST, CL, EL, KO, KDP, ELF and STZ.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg1OTU3",
-      "tags": [
-        "Beverages",
-        "Household & Personal Care",
-        "Target Price Change",
-        "Rating Change",
-        "Annual Outlook"
-      ],
-      "publish_time": "2026-12-16 05:00",
-      "thumbnail": "https://ir.citi.com/nLa6mp3q2cMuSvdzmknSlApJUJ8EA2FzQUXPrSXh2PO9MSrNJ-pf7wiePMtWCdCJ2WJ5AJK3-vw6byZMb0-2dg%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30486190",
-      "title": "Western Europe Aerospace & Defense: 2027 Outlook",
-      "summary": "In commercial Original Equipment, demand isn't the issue; it's supply chains, with engines and ex-Spirit work packages pacing the ramp. We also look at themes for aftermarket and defense. We're downgrading QinetiQ and TKMS to Neutral, and review our preferred names in this note.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg2MTkw",
-      "tags": [
-        "Aerospace & Defense",
-        "Diversified Commercial Services",
-        "Target Price Change",
-        "Rating Change",
-        "Annual Outlook"
-      ],
-      "publish_time": "2026-12-16 00:00",
-      "thumbnail": "https://ir.citi.com/vkZrrdlQmoUG-AsKcye17RXIA-XCC0ZOBTTA_9L-tq3JLQw7Vop49QphWykIPULJG5rZAjElykXZmpEun7_-Gw%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30486217",
-      "title": "European Pharmaceuticals: 2027 Outlook",
-      "summary": "We see Europe Pharmaceuticals facing conflicting factors in 2027 but maintain a net positive view, noting likely continued macro support as the market tilts to quality defensives. We think this should continue to afford the sector a premium multiple. We offer further analysis herein.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg2MjE3",
-      "tags": [
-        "Pharmaceuticals",
-        "Biotechnology",
-        "Clinical Trials",
-        "Annual Outlook"
-      ],
-      "publish_time": "2026-12-16 00:30",
-      "thumbnail": "https://ir.citi.com/vnwZmHrrp5NAKjS02x_bzaLcGLs179RT8lFbF0twrfq488r1drU4Conz5a6cUanLCe4XfImnUQWRJMjcCUmHVg%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30486375",
-      "title": "Emerging Markets El Niño Monthly Tracker",
-      "summary": "The Super El Niño continues to reach new record levels with the expected peak shifting from December to January. Emerging-markets food inflation momentum is now most pronounced in Latin America, led by Peru, but still elevated in South/Southeast Asia. We offer more takeaways in this note.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg2Mzc1",
-      "tags": [
-        "Economic Analysis",
-        "Climate Change",
-        "Inflation",
-        "Emerging Markets",
-        "El Niño",
-        "El Niño Monthly Tracker"
-      ],
-      "publish_time": "2026-12-16 02:41",
-      "thumbnail": "https://ir.citi.com/-jchNh8UP2D5U_TPOpYi8EqFcWb5Mrpar3cCVhfHmcIl94ZApGY7kIBerOdbiKy_18sjUMvBrea-OU7s6muByQ%3D%3D"
-    },
-    {
-      "platform": "Citi",
-      "doc_id": "30486200",
-      "title": "European Equity Strategy: Uses of Cash",
-      "summary": "In this special report, we assess how European companies are spending their cash and how they might allocate it across capex, M&A, dividends, and share buybacks over the next year. With operating cash flows set to reach record highs this year, we find cash has rotated primarily toward M&A.",
-      "link": "https://www.citivelocity.com/rendition/eppublic/documentService/ZG9jX2lkPTMwNDg2MjAw",
-      "tags": [
-        "Super-Sector Analysis",
-        "Theme Investing"
-      ],
-      "publish_time": "2026-12-15 14:27",
-      "thumbnail": "https://ir.citi.com/7ZytmigbcgWcBHBWPT74IdWI3G3Ku7wGyA_9BaZHbfP4P6pdGg3BvMYzmoz5xsKPLWAXphl0UITSExTyNTASHw%3D%3D"
     }
   ]
 }
