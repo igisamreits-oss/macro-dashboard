@@ -1,23 +1,9 @@
 {
-  "fetched_at": "2026-12-24T10:34:30.123960+00:00",
-  "window_start": "2026-12-17",
-  "window_end": "2027-01-21",
+  "fetched_at": "2026-12-24T22:31:42.743037+00:00",
+  "window_start": "2026-12-18",
+  "window_end": "2027-01-22",
   "source": "schedule.yml",
   "events": [
-    {
-      "date": "2026-12-17",
-      "country": "UK",
-      "indicator_id": "boe",
-      "time_kst": "21:00",
-      "note": ""
-    },
-    {
-      "date": "2026-12-17",
-      "country": "EU",
-      "indicator_id": "ecb",
-      "time_kst": "22:15",
-      "note": ""
-    },
     {
       "date": "2026-12-18",
       "country": "JP",
