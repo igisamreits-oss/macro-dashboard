@@ -1,15 +1,7 @@
 {
-  "fetched_at": "2026-12-25T13:08:41.211993+00:00",
-  "window_start": "2026-12-18",
-  "window_end": "2027-01-22",
+  "fetched_at": "2026-12-26T01:05:26.920533+00:00",
+  "window_start": "2026-12-19",
+  "window_end": "2027-01-23",
   "source": "schedule.yml",
-  "events": [
-    {
-      "date": "2026-12-18",
-      "country": "JP",
-      "indicator_id": "boj",
-      "time_kst": "12:00",
-      "note": ""
-    }
-  ]
+  "events": []
 }
