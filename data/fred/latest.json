@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T10:34:14.566026+00:00",
+  "fetched_at": "2026-12-31T22:34:46.444188+00:00",
   "indicators": {
     "us_cpi_yoy": {
       "actual": 3.7,
@@ -35,7 +35,7 @@
       "rate": 4.25,
       "next_meeting": null,
       "consensus_rate": null,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "source": "fred"
     }
   }
